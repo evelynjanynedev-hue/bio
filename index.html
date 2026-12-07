@@ -608,6 +608,41 @@
       text-align: center;
     }
 
+    .flow {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 0;
+      margin-top: 28px;
+      border: 1px solid var(--line);
+      background: var(--bone);
+    }
+    .flow-step {
+      padding: 18px 18px 20px;
+      min-width: 0;
+      border-right: 1px solid var(--line);
+    }
+    .flow-step:last-child { border-right: 0; }
+    .flow-step .fk {
+      color: var(--bronze-deep);
+      font-family: var(--mono);
+      font-size: 8.5px;
+      font-weight: 500;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    .flow-step h3 {
+      margin-top: 10px;
+      font-size: 16px;
+      line-height: 1.15;
+      letter-spacing: -.02em;
+    }
+    .flow-step p {
+      margin-top: 6px;
+      color: var(--muted);
+      font-size: 11.5px;
+      line-height: 1.5;
+    }
+
     /* ---------- frentes ---------- */
 
     .frentes {
@@ -1455,6 +1490,10 @@
       .band-label { padding-top: 0; }
       .gate-head { grid-template-columns: minmax(0, 1fr); gap: 18px; }
       .gate { grid-template-columns: minmax(0, 1fr); }
+      .flow { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .flow-step:nth-child(2n) { border-right: 0; }
+      .flow-step:nth-child(-n+4) { border-bottom: 1px solid var(--line); }
+      .flow-step:last-child { grid-column: 1 / -1; border-bottom: 0; }
       .plans { grid-template-columns: minmax(0, 1fr); }
       .plan .plan-for { min-height: 0; }
       .invest-notes { grid-template-columns: minmax(0, 1fr); }
@@ -1500,6 +1539,9 @@
       .eco-card { padding: 19px 20px 22px; }
       .eco-card .eco-num { margin-bottom: 13px; }
       .eco-card h3 { font-size: 22px; }
+      .flow { grid-template-columns: minmax(0, 1fr); }
+      .flow-step { border-right: 0; border-bottom: 1px solid var(--line); }
+      .flow-step:last-child { border-bottom: 0; }
 
       .frentes { grid-template-columns: minmax(0, 1fr); }
       .frente,
@@ -1716,6 +1758,34 @@
         </div>
 
         <p class="eco-note">Um ciclo vivo: negócios definem a direção, conhecimento testa, criatividade traduz, expressão comunica, tecnologia sustenta e pessoas avaliam.</p>
+
+        <div class="flow" aria-label="Fluxo do ecossistema">
+          <article class="flow-step">
+            <span class="fk">01 · Canais</span>
+            <h3>Aquisição</h3>
+            <p>Orgânico, pago, social, parceria, indicação e comunidade levam para o mesmo lugar.</p>
+          </article>
+          <article class="flow-step">
+            <span class="fk">02 · Conversa</span>
+            <h3>Atendimento</h3>
+            <p>A conversa reconhece contexto, qualifica e orienta o próximo passo com clareza.</p>
+          </article>
+          <article class="flow-step">
+            <span class="fk">03 · Conversão</span>
+            <h3>Decisão</h3>
+            <p>Oferta certa, escopo visível e ação simples. O cliente escolhe com confiança.</p>
+          </article>
+          <article class="flow-step">
+            <span class="fk">04 · Operação</span>
+            <h3>Entrega</h3>
+            <p>CRM, automação e responsáveis conectam promessa, venda e serviço.</p>
+          </article>
+          <article class="flow-step">
+            <span class="fk">05 · Aprendizado</span>
+            <h3>Otimização</h3>
+            <p>Dados, fatos e revisão contínua ajustam estratégia, canal e atendimento.</p>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -1751,19 +1821,19 @@
           <article class="frente reveal">
             <div class="frente-top"><span class="n">03</span><span class="tag">Receita</span></div>
             <h3>Growth &amp; vendas</h3>
-            <p>Aquisição, conteúdo, funil, prospecção, atendimento e follow-up conectados à entrega. Menos desperdício, mais conversa certa.</p>
+            <p>Aquisição, conteúdo, funil, prospecção, atendimento e follow-up conectados à entrega. Cada canal leva à conversa certa.</p>
             <ul class="deliv">
-              <li>Funil, conteúdo e cadência</li>
-              <li>Dashboard comercial</li>
+              <li>Canais, funil e cadência</li>
+              <li>CRM e dashboard comercial</li>
             </ul>
           </article>
           <article class="frente reveal">
             <div class="frente-top"><span class="n">04</span><span class="tag">Tecnologia</span></div>
             <h3>IA &amp; operação</h3>
-            <p>Agentes, automações, dados e processos com humano no loop. A tecnologia tira o trabalho mecânico do caminho e devolve capacidade de decisão.</p>
+            <p>Agentes, automações, dados e processos com humano no loop. O atendimento ganha velocidade; as decisões sensíveis seguem com pessoas.</p>
             <ul class="deliv">
-              <li>Agentes e automações</li>
-              <li>Playbooks e governança</li>
+              <li>Agentes de conversa e operação</li>
+              <li>Playbooks, integrações e governança</li>
             </ul>
           </article>
           <article class="frente reveal">
@@ -1778,7 +1848,7 @@
           <article class="frente reveal">
             <div class="frente-top"><span class="n">06</span><span class="tag">Pessoas</span></div>
             <h3>Comunidade &amp; educação</h3>
-            <p>Aulas, encontros, parcerias e trocas que transformam conhecimento em distribuição, repertório e oportunidade real.</p>
+            <p>Aulas, encontros, parcerias e trocas que transformam conhecimento em distribuição, repertório e oportunidade real. A comunidade continua antes e depois da venda.</p>
             <ul class="deliv">
               <li>Trilhas, aulas e encontros</li>
               <li>Parcerias e conexões</li>
@@ -2172,6 +2242,14 @@
           <details>
             <summary>Como vocês medem resultado?<span class="plus" aria-hidden="true">+</span></summary>
             <div class="answer"><p>Cada iniciativa nasce com tese, hipótese, linha de base, indicador e critério de revisão. O resultado pode ser atingido, parcial, negativo ou inconclusivo — e é tratado pelo nome correto, com evidência e contexto.</p></div>
+          </details>
+          <details>
+            <summary>Como as estratégias são ajustadas?<span class="plus" aria-hidden="true">+</span></summary>
+            <div class="answer"><p>Cada ação gera um registro: origem, conversa, conversão, entrega e resultado. O que funciona é padronizado; o que precisa mudar é revisado. O sistema aprende com fatos, não com opinião isolada.</p></div>
+          </details>
+          <details>
+            <summary>Como vocês usam persuasão e comportamento do consumidor?<span class="plus" aria-hidden="true">+</span></summary>
+            <div class="answer"><p>Usamos ciência da decisão com ética: clareza, prova, contexto, redução de risco e escolha real. O cliente continua no controle. Consentimento, privacidade e verdade são critérios de toda estratégia.</p></div>
           </details>
           <details>
             <summary>A IA vai substituir as pessoas da minha equipe?<span class="plus" aria-hidden="true">+</span></summary>

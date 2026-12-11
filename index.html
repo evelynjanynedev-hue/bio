@@ -1061,6 +1061,73 @@
     }
     .icp-note b { color: var(--paper); font-weight: 500; }
 
+    /* ---------- valor & solução ---------- */
+
+    .valor {
+      margin-top: clamp(40px, 5.5vw, 64px);
+      padding-top: 24px;
+      border-top: 1px solid var(--line-strong);
+    }
+    .valor-head {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
+      gap: clamp(24px, 4vw, 56px);
+      align-items: end;
+    }
+    .valor-head .kicker { margin-bottom: 12px; }
+    .valor-head .h3 { color: var(--paper); max-width: 34ch; }
+    .valor-note {
+      font-size: 13px;
+      line-height: 1.6;
+      color: var(--muted);
+      max-width: 48ch;
+    }
+    .valor-cols {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 34px minmax(0, 1.25fr);
+      gap: 18px;
+      margin-top: 24px;
+      padding-bottom: 9px;
+      border-bottom: 1px solid var(--line);
+      font-family: var(--mono);
+      font-size: 8px;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--faint);
+    }
+    .valor-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 34px minmax(0, 1.25fr);
+      gap: 18px;
+      padding: 15px 0;
+      border-bottom: 1px solid var(--line);
+      align-items: start;
+    }
+    .valor-row:last-child { border-bottom: 0; }
+    .valor-row strong {
+      display: block;
+      font-family: var(--display);
+      font-size: 15.5px;
+      font-weight: 600;
+      letter-spacing: -.02em;
+      line-height: 1.2;
+      color: var(--paper);
+    }
+    .valor-row p {
+      margin-top: 5px;
+      font-size: 12px;
+      line-height: 1.55;
+      color: var(--muted);
+      max-width: 40ch;
+    }
+    .valor-row .v-ar {
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--bronze-deep);
+      padding-top: 2px;
+    }
+    .v-sol strong { color: #E3BE8C; }
+
     /* ---------- tensões ---------- */
 
     .tensions {
@@ -2813,6 +2880,11 @@
       .nav { gap: 20px; }
     }
 
+    @media (max-width: 1180px) {
+      .nav { display: none; }
+      .menu-btn { display: inline-flex; }
+    }
+
     @media (max-width: 980px) {
       .nav { display: none; }
       .menu-btn { display: inline-flex; }
@@ -2850,6 +2922,11 @@
       .consciencia { grid-template-columns: minmax(0, 1fr); gap: 22px; }
       .icp-head { grid-template-columns: minmax(0, 1fr); align-items: start; }
       .icp-grid { grid-template-columns: minmax(0, 1fr); }
+      .valor-head { grid-template-columns: minmax(0, 1fr); align-items: start; }
+      .valor-cols { display: none; }
+      .valor-row { grid-template-columns: minmax(0, 1fr); gap: 6px; padding: 16px 0; }
+      .valor-row .v-ar { display: none; }
+      .v-sol { margin-top: 4px; padding-left: 12px; border-left: 1px solid var(--bronze-deep); }
       .tension-labels { display: none; }
       .tension-row { grid-template-columns: 24px minmax(0, 1fr); gap: 6px 12px; }
       .t-no { grid-row: 1 / span 3; }
@@ -3035,6 +3112,7 @@
 
       <nav class="nav" aria-label="Seções do site">
         <a href="#essencia"><span class="n">01</span>Essência</a>
+        <a href="#diagnostico"><span class="n">02</span>Diagnóstico</a>
         <a href="#operacao"><span class="n">03</span>Operação</a>
         <a href="#escala"><span class="n">05</span>Escala</a>
         <a href="#canais"><span class="n">06</span>Canais</a>
@@ -3123,7 +3201,7 @@
 
         <div class="hero-foot">
           <div>
-            <p class="hero-lead">A EKKO lê o motivo no diagnóstico, organiza a operação e assume a aquisição como assinatura mensal. Para negócios de alto ticket que já entregam resultado.</p>
+            <p class="hero-lead">Seu cliente chega com intenção, é recebido com contexto e encontra uma marca que já sabe quem ele é. A EKKO conecta diagnóstico, canais e atendimento em uma operação mensal — feita para negócios de alto ticket que já entregam resultado.</p>
             <div class="hero-ctas">
               <a class="btn btn-solid" data-link="whatsapp" href="#comece">Aplicar ao diagnóstico <span class="ar" aria-hidden="true">→</span></a>
               <a class="btn" href="#escala">Ver a conta da recorrência <span class="ar" aria-hidden="true">↘</span></a>
@@ -3143,7 +3221,7 @@
               <span class="b-no">02</span>
               <div>
                 <strong>Assinatura mensal</strong>
-                <p>Fee claro, escopo à vista e otimização a cada ciclo.</p>
+                <p>Valor claro, escopo à vista e otimização a cada ciclo.</p>
               </div>
             </div>
             <div class="brief-row">
@@ -3203,7 +3281,8 @@
             <h2 class="h2" id="icpTitle">Feito para negócios de <em>alto ticket</em>.</h2>
           </div>
           <div class="rv" style="--i:1">
-            <p class="lead">Ticket alto, decisão de confiança e receita recorrente. Nesses negócios, cada lead perdido custa caro e cada cliente fechado sustenta a operação.</p>
+            <p class="lead">Ticket alto, decisão de confiança e receita recorrente. Aqui, cada conversa certa pode virar um contrato de alto valor, e cada cliente fechado abre espaço para o próximo ciclo.</p>
+            <p class="lead" style="margin-top: 14px;">Você já tem demanda, entrega e reputação. O que falta é previsibilidade: saber de onde vem o próximo cliente, quanto custa para chegar e quando fecha.</p>
           </div>
         </div>
 
@@ -3228,7 +3307,54 @@
           </article>
         </div>
 
-        <p class="icp-note"><b>Por que esse perfil:</b> o cliente vale milhares, a compra passa por confiança e a operação vive de follow-up. É onde o diagnóstico encontra a maior margem por lead.</p>
+        <div class="valor rv">
+          <div class="valor-head">
+            <div>
+              <p class="kicker">O que você valoriza</p>
+              <h3 class="h3">Os maiores problemas do seu negócio, com a solução ao lado.</h3>
+            </div>
+            <p class="valor-note">Você valoriza tempo, clareza e resultado. A EKKO entrega os três no mesmo sistema, com escopo, dono e leitura em cada ciclo.</p>
+          </div>
+
+          <div class="valor-cols" aria-hidden="true">
+            <span>O que você sente hoje</span>
+            <span></span>
+            <span>O que a EKKO entrega</span>
+          </div>
+
+          <div class="valor-row">
+            <div><strong>Demanda que oscila</strong><p>O próximo cliente depende do mês e a agenda muda de ritmo.</p></div>
+            <span class="v-ar" aria-hidden="true">→</span>
+            <div class="v-sol"><strong>Pipeline previsível</strong><p>Origem, cadência e leitura semanal. Você sabe de onde vem o próximo cliente.</p></div>
+          </div>
+          <div class="valor-row">
+            <div><strong>Lead que esfria na fila</strong><p>A resposta chega tarde e a conversa perde o fio.</p></div>
+            <span class="v-ar" aria-hidden="true">→</span>
+            <div class="v-sol"><strong>Resposta em segundos</strong><p>Contexto, qualificação e agenda no mesmo fluxo, com o histórico da pessoa.</p></div>
+          </div>
+          <div class="valor-row">
+            <div><strong>Verba que rende pouco</strong><p>O investimento sobe e a leitura fica em aberto.</p></div>
+            <span class="v-ar" aria-hidden="true">→</span>
+            <div class="v-sol"><strong>Conta por canal</strong><p>CAC, margem e payback comparados com a régua definida antes do teste.</p></div>
+          </div>
+          <div class="valor-row">
+            <div><strong>Marca que muda de tom</strong><p>Cada ponto fala de um jeito e a experiência se dispersa.</p></div>
+            <span class="v-ar" aria-hidden="true">→</span>
+            <div class="v-sol"><strong>Uma voz em cada ponto</strong><p>Promessa, conversa, entrega e follow-up com o mesmo padrão.</p></div>
+          </div>
+          <div class="valor-row">
+            <div><strong>Tempo consumido pela operação</strong><p>O decisor vira gargalo de cada conversa.</p></div>
+            <span class="v-ar" aria-hidden="true">→</span>
+            <div class="v-sol"><strong>Agentes no repetitivo</strong><p>Humanos no que decide, com atendimento próximo em escala.</p></div>
+          </div>
+          <div class="valor-row">
+            <div><strong>Decisão em aberto</strong><p>O mês fecha e a causa do resultado segue difusa.</p></div>
+            <span class="v-ar" aria-hidden="true">→</span>
+            <div class="v-sol"><strong>Relatório mensal</strong><p>Fato, dono e próximo passo. Cada ciclo começa com uma decisão clara.</p></div>
+          </div>
+        </div>
+
+        <p class="icp-note"><b>O que isso significa:</b> o cliente vale milhares, a compra passa por confiança e a operação vive de follow-up. É onde o diagnóstico encontra a maior margem por lead.</p>
       </div>
     </section>
 
@@ -3282,7 +3408,9 @@
             <p class="kicker">Trajetória · Evelyn</p>
             <h3 class="founder-h">Tecnologia desde os 14. Vendas como escola. <em>Neurociência como lente.</em></h3>
             <p class="founder-p">A tecnologia entrou na minha vida aos 14 anos, movida por curiosidade e pelo gosto de entender como as coisas funcionam por dentro. Ela virou meu jeito de ler o mundo: uma linguagem para transformar intenção em sistema.</p>
-            <p class="founder-p">Passei por vendas e desenvolvimento de negócios em startups e por agências de marketing. Aprendi a construir receita conversando com quem decide, a traduzir mercado em proposta e a sustentar relações que atravessam ciclos.</p>
+            <p class="founder-p">Sou Evelyn, fundadora da EKKO. Construo pontes entre estratégia e execução: leio o negócio, desenho o caminho e acompanho a operação até o resultado aparecer no caixa. Gosto de estar perto do cliente, ouvir o que ele diz e o que ele evita dizer, e transformar essa escuta em decisão.</p>
+            <p class="founder-p">Vendas foi a minha escola mais longa. Trabalhei com novos negócios em startups, do primeiro contato à assinatura: prospecção ativa, reuniões de descoberta, construção de pipeline, proposta, negociação e parcerias. Aprendi que receita nasce de relação, e que relação se sustenta com clareza, cadência e follow-up. Ciclos longos me ensinaram a respeitar o tempo do cliente, a cuidar do processo e a sustentar a conversa até a decisão.</p>
+            <p class="founder-p">Passei também por agências de marketing, onde marca, canais e aquisição ganharam corpo. Aprendi a traduzir mercado em proposta, a alinhar promessa e entrega e a conduzir projetos com várias mãos ao mesmo tempo.</p>
             <p class="founder-p">Artes, filosofia e neurociência entraram como repertório de conexão. A arte ensina composição; a filosofia, critério; a neurociência mostra como atenção, memória e confiança se formam. Juntei as três para desenhar experiências que ligam pessoas, decisões e resultados.</p>
             <p class="founder-p">Nos canais de aquisição, esse repertório vira diferencial. Leio algoritmos, distribuição e comportamento como um sistema vivo: a plataforma muda a regra, e o método encontra o padrão. É assim que atenção vira conversa, conversa vira receita e receita vira previsibilidade.</p>
             <p class="founder-sign">Evelyn · fundadora da EKKO</p>
@@ -3291,7 +3419,7 @@
             <p class="kicker">O fio que conecta</p>
             <ul>
               <li><span class="traj-k">14 anos</span><div><strong>Primeiro contato</strong><p>Curiosidade que virou ofício: construir, testar e entender por dentro.</p></div></li>
-              <li><span class="traj-k">Startups</span><div><strong>Vendas &amp; desenvolvimento de negócios</strong><p>Receita construída na conversa, na escuta e na leitura de mercado.</p></div></li>
+              <li><span class="traj-k">Startups</span><div><strong>Vendas &amp; desenvolvimento de negócios</strong><p>Prospecção, pipeline, negociação e parcerias: receita construída na conversa, na escuta e na leitura de mercado.</p></div></li>
               <li><span class="traj-k">Agências</span><div><strong>Marca, canais e aquisição</strong><p>Repertório de posicionamento, campanha e crescimento com método.</p></div></li>
               <li><span class="traj-k">Canais</span><div><strong>Algoritmos &amp; distribuição</strong><p>Leitura de plataforma, intenção e dados para transformar atenção em receita.</p></div></li>
               <li><span class="traj-k">Hoje</span><div><strong>EKKO</strong><p>Estratégia, cultura e operação com agentes: a síntese dessa bagagem.</p></div></li>
@@ -3380,7 +3508,7 @@
             </div>
           </div>
 
-          <blockquote class="j-quote">Essência é o que permanece quando a campanha muda.</blockquote>
+          <blockquote class="j-quote">Vínculo nasce quando o cuidado se repete.</blockquote>
           <p class="j-sign">Princípio EKKO · 09</p>
         </div>
       </div>
@@ -3400,7 +3528,7 @@
             <h2 class="h2">Primeiro o diagnóstico. Depois a <em>estratégia</em>.</h2>
           </div>
           <div class="rv" style="--i:1">
-            <p class="lead">Você define a direção uma vez, com contexto. O diagnóstico revela o motivo; a metodologia é a consequência. O sistema conduz a execução e devolve cada resultado em fatos.</p>
+            <p class="lead">Em duas semanas, você entende o que move a receita, o que trava a operação e qual rota faz sentido. A metodologia vem depois, como consequência do que os fatos mostram.</p>
           </div>
         </div>
 
@@ -3456,7 +3584,7 @@
             </div>
             <div class="doc-meta">
               <span>Ciclo 01 · 14 dias</span>
-              <span>3 frentes · 1 experimento</span>
+              <span>3 hipóteses · 1 experimento</span>
             </div>
             <dl class="doc-rows">
               <div class="doc-row">
@@ -3476,7 +3604,7 @@
                 <dd>Atendimento em 60 segundos com prova de agenda. Primeiro experimento com leitura em 21 dias.</dd>
               </div>
             </dl>
-            <div class="doc-foot">Rota sugerida — 90 dias · 3 frentes · 1 experimento por ciclo</div>
+            <div class="doc-foot">Rota sugerida — 90 dias · 3 hipóteses · 1 experimento por ciclo</div>
           </div>
 
           <div class="rv" style="--i:1">
@@ -3560,7 +3688,7 @@
             <h2 class="h2">Dois agentes. Uma operação que <em>aprende</em>.</h2>
           </div>
           <div class="rv" style="--i:1">
-            <p class="lead">Grok observa o sistema e encontra a contradição. Hermes executa o playbook, mede e melhora a habilidade. A decisão sensível fica com gente.</p>
+            <p class="lead">O cliente pergunta uma vez e recebe contexto, número e próximo passo. Grok observa o sistema e encontra a contradição; Hermes executa o playbook, mede e melhora a habilidade. A decisão sensível fica com gente.</p>
           </div>
         </div>
 
@@ -3749,7 +3877,7 @@
             <h2 class="h2">Sete camadas. Um <em>ciclo</em>.</h2>
           </div>
           <div class="rv" style="--i:1">
-            <p class="lead">Clique em cada camada para ver o que entra, o que sai e o que é medido. O ciclo recomeça com um fato novo.</p>
+            <p class="lead">Clique em cada camada para ver o que entra, o que sai e o que é medido. Sete camadas conectadas sustentam a experiência que o seu cliente sente. O ciclo recomeça com um fato novo.</p>
           </div>
         </div>
 
@@ -4214,7 +4342,7 @@
             <h2 class="h2">Chegamos com o trabalho <em>começado</em>.</h2>
           </div>
           <div class="rv" style="--i:1">
-            <p class="lead">A EKKO entrega artefatos prontos e adapta à sua essência. Você recebe operação, critério e registro desde as primeiras semanas.</p>
+            <p class="lead">Peças, playbooks e agentes chegam prontos para a sua realidade e se ajustam à sua essência. Você recebe operação, critério e registro desde as primeiras semanas.</p>
           </div>
         </div>
 
@@ -4500,7 +4628,7 @@
           <div class="rv">
             <h2 class="h2">Decisão acontece em <em>conexão</em>.</h2>
             <p class="lead mt-24">A neurociência que aplicamos é a das relações: atenção, memória, confiança e pertencimento. Com consentimento, verdade e escolha real.</p>
-            <blockquote class="sci-quote">Se o cliente visse como a experiência foi desenhada, ele agradeceria.<cite>Teste do sol · princípio EKKO</cite></blockquote>
+            <blockquote class="sci-quote">Cada escolha da experiência tem uma razão que você consegue explicar ao seu cliente.<cite>Teste do sol · princípio EKKO</cite></blockquote>
           </div>
 
           <div class="sci-list rv" style="--i:1">
@@ -4682,7 +4810,7 @@
           </article>
         </div>
 
-        <p class="kicker mt-56">A cunha</p>
+        <p class="kicker mt-56">A escada de valor</p>
         <div class="steps" style="margin-top: 18px;">
           <article class="step rv">
             <div class="step-no">01</div>
@@ -4705,8 +4833,8 @@
         </div>
 
         <div class="moat-head">
-          <p class="kicker">Por que a EKKO captura essa demanda</p>
-          <p class="rev-note">Quatro ativos · difícil de copiar</p>
+          <p class="kicker">Por que a EKKO entrega o que promete</p>
+          <p class="rev-note">Quatro ativos · um sistema</p>
         </div>
         <div class="moat">
           <div class="moat-item rv">
@@ -4735,7 +4863,7 @@
           <p class="kicker">O diferencial do fundador</p>
           <p class="rev-note">Seis camadas · uma capacidade</p>
         </div>
-        <h3 class="h3" style="margin-top: 14px; max-width: 44ch;">Seis camadas que a concorrência copia pela metade.</h3>
+        <h3 class="h3" style="margin-top: 14px; max-width: 44ch;">Seis camadas que sustentam cada entrega.</h3>
         <div class="moat fdiff">
           <div class="moat-item rv">
             <span class="m-k">01</span>
@@ -4788,7 +4916,7 @@
             <h2 class="h2">Primeiro método. Depois máquina de receita. Depois <em>plataforma</em>.</h2>
           </div>
           <div class="rv" style="--i:1">
-            <p class="lead">A rota organiza ambição em etapas verificáveis. Cada ano adiciona uma camada: fundação, escala e produto.</p>
+            <p class="lead">A rota organiza a ambição em etapas verificáveis. Cada ano adiciona uma camada — fundação, escala e produto — e cada camada chega até você como mais consistência.</p>
           </div>
         </div>
 
@@ -4857,29 +4985,29 @@
         </div>
 
         <div class="moat-head">
-          <p class="kicker">Riscos &amp; mitigação</p>
-          <p class="rev-note">O que pode dar errado · o que fazemos</p>
+          <p class="kicker">Compromissos</p>
+          <p class="rev-note">O que você recebe · em cada ciclo</p>
         </div>
         <div class="risks">
           <div class="risk rv">
-            <span class="r-k">Risco 01 · Concentração</span>
-            <span class="risk-t">Receita apoiada em poucos clientes</span>
-            <p><b>Mitigação:</b> diagnóstico como entrada, ciclos de três meses e expansão modular ampliam a base a cada trimestre.</p>
+            <span class="r-k">Compromisso 01 · Clareza</span>
+            <span class="risk-t">Você sabe o que entra, o que sai e o que é medido</span>
+            <p><b>Na prática:</b> escopo, indicadores e critério de leitura definidos antes do primeiro teste.</p>
           </div>
           <div class="risk rv" style="--i:1">
-            <span class="r-k">Risco 02 · Fundadora</span>
-            <span class="risk-t">O método apoiado em uma pessoa</span>
-            <p><b>Mitigação:</b> playbooks, memória em disco e agentes documentam a operação; o time aprende fazendo.</p>
+            <span class="r-k">Compromisso 02 · Cadência</span>
+            <span class="risk-t">Um fato novo a cada mês</span>
+            <p><b>Na prática:</b> leitura semanal, relatório mensal e decisão registrada com dono e data.</p>
           </div>
           <div class="risk rv" style="--i:2">
-            <span class="r-k">Risco 03 · Plataforma</span>
-            <span class="risk-t">Algoritmos e canais mudam de regra</span>
-            <p><b>Mitigação:</b> leitura semanal, diversificação de canais e dados proprietários em cada conta.</p>
+            <span class="r-k">Compromisso 03 · Presença</span>
+            <span class="risk-t">Gente no que decide, agente no repetitivo</span>
+            <p><b>Na prática:</b> atendimento assistido, handoff humano e revisão em cada entrega sensível.</p>
           </div>
           <div class="risk rv" style="--i:3">
-            <span class="r-k">Risco 04 · Execução</span>
-            <span class="risk-t">Agentes erram e a confiança custa caro</span>
-            <p><b>Mitigação:</b> maker/checker, revisão humana e log de decisão em cada entrega.</p>
+            <span class="r-k">Compromisso 04 · Continuidade</span>
+            <span class="risk-t">O método fica com você</span>
+            <p><b>Na prática:</b> playbooks, memória e time treinado para sustentar a operação em cada ciclo.</p>
           </div>
         </div>
 
@@ -4903,7 +5031,7 @@
         <div class="split split--wide">
           <div class="rv">
             <h2 class="h2">Comece pelo <em>diagnóstico</em>.</h2>
-            <p class="lead mt-24">Uma conversa de 30 minutos para entender o estágio da operação. Depois, duas semanas de diagnóstico e uma devolutiva com a rota.</p>
+            <p class="lead mt-24">Uma conversa de 30 minutos para entender o estágio da operação. Depois, duas semanas de diagnóstico e uma devolutiva com a rota. Você sai com clareza sobre o próximo passo, em qualquer cenário.</p>
             <div class="hero-ctas">
               <a class="btn btn-solid" data-link="whatsapp" href="#comece">Agendar diagnóstico <span class="ar" aria-hidden="true">→</span></a>
               <a class="btn" href="#investimento">Rever investimento <span class="ar" aria-hidden="true">↗</span></a>
@@ -4987,7 +5115,7 @@
       <div class="foot-grid">
         <div class="foot-brand">
           <p class="kicker">EKKO Tech</p>
-          <p>Negócios com direção, estratégia que conecta e tecnologia com propósito. Um ecossistema para extrair a essência, operar canais, decidir com fatos e crescer em comunidade.</p>
+          <p>Um ecossistema para negócios de alto ticket: essência extraída, canais operando, decisões com fatos e uma marca que o cliente sente em cada ponto.</p>
         </div>
         <div class="foot-col">
           <p class="kicker">Navegar</p>

@@ -710,6 +710,92 @@
     .flow4-item:last-child::after { content: ""; }
     .flow3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 
+    /* ---------- jornada do cliente ---------- */
+
+    .jornada {
+      margin-top: clamp(46px, 6vw, 74px);
+      padding-top: 22px;
+      border-top: 1px solid var(--ink);
+    }
+    .jornada-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .jornada-head .kicker { margin: 0; }
+    .jornada-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      border-top: 1px solid var(--line-strong);
+      margin-top: 22px;
+    }
+    .j-step {
+      padding: 18px 18px 0 0;
+      border-right: 1px solid var(--line);
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+    }
+    .j-step:last-child { border-right: 0; padding-right: 0; }
+    .j-no {
+      font-family: var(--mono);
+      font-size: 8px;
+      letter-spacing: .12em;
+      color: var(--bronze-deep);
+    }
+    .j-step h4 {
+      margin-top: 9px;
+      font-family: var(--display);
+      font-size: 15px;
+      font-weight: 600;
+      letter-spacing: -.02em;
+      line-height: 1.1;
+    }
+    .j-feel {
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px solid var(--line);
+      font-size: 11.5px;
+      line-height: 1.5;
+      color: var(--ink-soft);
+    }
+    .j-feel b {
+      display: block;
+      margin-bottom: 4px;
+      font-family: var(--mono);
+      font-size: 7.5px;
+      letter-spacing: .09em;
+      text-transform: uppercase;
+      color: var(--bronze-deep);
+      font-weight: 400;
+    }
+    .j-do {
+      margin-top: 9px;
+      font-size: 10.5px;
+      line-height: 1.5;
+      color: var(--muted);
+    }
+    .j-quote {
+      margin-top: 26px;
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: clamp(22px, 2.5vw, 31px);
+      line-height: 1.2;
+      letter-spacing: -.018em;
+      max-width: 44ch;
+      color: var(--ink);
+    }
+    .j-sign {
+      margin-top: 10px;
+      font-family: var(--mono);
+      font-size: 8.5px;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--faint);
+    }
+
     /* ---------- tese ---------- */
 
     .thesis {
@@ -2743,6 +2829,11 @@
       .report-col + .report-col { border-left: 0; padding-left: 0; border-top: 1px solid var(--line); }
       .integrations { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .moat, .rev-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .jornada-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .j-step { border-bottom: 1px solid var(--line); padding-bottom: 16px; }
+      .j-step:nth-child(2n) { border-right: 0; padding-right: 0; }
+      .j-step:last-child { border-bottom: 0; }
+      .j-step:last-child:nth-child(odd) { grid-column: span 2; border-right: 0; padding-right: 0; }
       .moat.fdiff { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .funnel-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .fstep { border-bottom: 1px solid var(--line); padding-bottom: 16px; }
@@ -2801,6 +2892,10 @@
       .ask { border-right: 0; padding: 14px 0; border-bottom: 1px solid var(--line); }
       .ask:last-child { border-bottom: 0; }
       .flow4 { grid-template-columns: minmax(0, 1fr); }
+      .jornada-grid { grid-template-columns: minmax(0, 1fr); }
+      .j-step { border-right: 0; padding: 16px 0; }
+      .j-step:last-child { border-bottom: 0; }
+      .j-step:last-child:nth-child(odd) { grid-column: auto; }
       .flow4-item { border-right: 0; padding: 16px 24px 16px 0; border-bottom: 1px solid var(--line); }
       .flow4-item:last-child { border-bottom: 0; }
       .flow4-item::after { right: 0; top: 16px; }
@@ -3015,19 +3110,20 @@
 
       <div class="shell">
         <div class="hero-top">
-          <p class="kicker">EKKO · Receita previsível para saúde, jurídico e contabilidade</p>
+          <p class="kicker">EKKO · Receita previsível para negócios de alto ticket</p>
           <p class="kicker hero-loc">Brasil · 2026</p>
         </div>
 
         <h1 class="hero-title" id="heroTitle">
           <span class="ln" style="--i:0">Receita previsível.</span>
-          <span class="ln" style="--i:1">Leads que <em>valem</em>.</span>
-          <span class="ln" style="--i:2">Sua marca no <em>centro</em>.</span>
+          <span class="ln" style="--i:1">Leads <em>qualificados</em>.</span>
+          <span class="ln" style="--i:2">Sua marca conectada</span>
+          <span class="ln" style="--i:3">no <em>centro</em>.</span>
         </h1>
 
         <div class="hero-foot">
           <div>
-            <p class="hero-lead">A EKKO lê o motivo no diagnóstico, organiza a operação e assume a aquisição como assinatura mensal. Para clínicas, escritórios de advocacia e contabilidade que já entregam resultado.</p>
+            <p class="hero-lead">A EKKO lê o motivo no diagnóstico, organiza a operação e assume a aquisição como assinatura mensal. Para negócios de alto ticket que já entregam resultado.</p>
             <div class="hero-ctas">
               <a class="btn btn-solid" data-link="whatsapp" href="#comece">Aplicar ao diagnóstico <span class="ar" aria-hidden="true">→</span></a>
               <a class="btn" href="#escala">Ver a conta da recorrência <span class="ar" aria-hidden="true">↘</span></a>
@@ -3073,8 +3169,8 @@
             <strong>14 dias</strong>
           </div>
           <div class="stat">
-            <span class="kicker">Nichos</span>
-            <strong>3 frentes</strong>
+            <span class="kicker">Perfil</span>
+            <strong>Alto ticket</strong>
           </div>
           <div class="stat">
             <span class="kicker">Ciclo mínimo</span>
@@ -3113,26 +3209,26 @@
 
         <div class="icp-grid">
           <article class="icp rv">
-            <span class="icp-k">01 · Saúde</span>
-            <h3>Clínicas de alto ticket</h3>
-            <p>Estética avançada, odontologia, medicina integrativa e especialidades. Cada paciente vale de R$ 3k a R$ 50k.</p>
+            <span class="icp-k">01 · Ticket alto</span>
+            <h3>Cada cliente vale milhares</h3>
+            <p>A margem por cliente sustenta a operação e abre espaço para investir em aquisição.</p>
             <span class="icp-why">Ticket que sustenta a operação</span>
           </article>
           <article class="icp rv" style="--i:1">
-            <span class="icp-k">02 · Jurídico</span>
-            <h3>Advocacia empresarial</h3>
-            <p>Escritórios de 5 a 50 advogados, com assessoria mensal e causas de ticket alto. A reputação abre a porta.</p>
-            <span class="icp-why">Causa que paga o ciclo</span>
+            <span class="icp-k">02 · Confiança</span>
+            <h3>A compra passa pela relação</h3>
+            <p>Reputação, prova e acompanhamento pesam mais que preço na hora de decidir.</p>
+            <span class="icp-why">Relação que abre a porta</span>
           </article>
           <article class="icp rv" style="--i:2">
-            <span class="icp-k">03 · Contabilidade</span>
-            <h3>Contabilidade consultiva</h3>
-            <p>Escritórios com 100 a 2.000 clientes, receita recorrente e operação de retenção. A previsibilidade nasce no modelo.</p>
-            <span class="icp-why">Recorrência que já existe</span>
+            <span class="icp-k">03 · Recorrência</span>
+            <h3>O cliente volta e indica</h3>
+            <p>A receita se repete e a base cresce por expansão, retenção e indicação.</p>
+            <span class="icp-why">Receita que se repete</span>
           </article>
         </div>
 
-        <p class="icp-note"><b>Por que esses três:</b> o cliente vale milhares, a compra passa por confiança e a operação vive de follow-up. É onde o diagnóstico encontra a maior margem por lead.</p>
+        <p class="icp-note"><b>Por que esse perfil:</b> o cliente vale milhares, a compra passa por confiança e a operação vive de follow-up. É onde o diagnóstico encontra a maior margem por lead.</p>
       </div>
     </section>
 
@@ -3241,6 +3337,51 @@
             <h4>Operação</h4>
             <p>Conversa, entrega, medição e novo aprendizado.</p>
           </article>
+        </div>
+
+        <div class="jornada rv">
+          <div class="jornada-head">
+            <p class="kicker">A essência na prática</p>
+            <p class="rev-note">Do primeiro olá à indicação</p>
+          </div>
+          <h3 class="h3 mt-24" style="max-width: 46ch;">A marca é o que o cliente sente em cada passagem.</h3>
+          <p class="lead mt-24" style="max-width: 66ch;">A essência vive na experiência: na promessa que aparece antes do clique, no tom da primeira resposta, na clareza da devolutiva, no cuidado com cada entrega e na relação que continua depois do resultado.</p>
+
+          <div class="jornada-grid">
+            <div class="j-step">
+              <span class="j-no">01</span>
+              <h4>Descoberta</h4>
+              <div class="j-feel"><b>O cliente sente</b>Reconhecimento. A promessa fala com a dor certa e ele pensa: isso é para mim.</div>
+              <p class="j-do">Conteúdo, busca e indicação com a mesma voz.</p>
+            </div>
+            <div class="j-step">
+              <span class="j-no">02</span>
+              <h4>Primeiro contato</h4>
+              <div class="j-feel"><b>O cliente sente</b>Acolhimento. Resposta em minutos, com nome, contexto e próximo passo.</div>
+              <p class="j-do">Atendimento humano assistido por agente.</p>
+            </div>
+            <div class="j-step">
+              <span class="j-no">03</span>
+              <h4>Diagnóstico</h4>
+              <div class="j-feel"><b>O cliente sente</b>Clareza. Ele se sente ouvido e enxerga a própria operação com nitidez.</div>
+              <p class="j-do">Escuta, mapa e devolutiva de 90 minutos.</p>
+            </div>
+            <div class="j-step">
+              <span class="j-no">04</span>
+              <h4>Operação</h4>
+              <div class="j-feel"><b>O cliente sente</b>Controle. Cada entrega chega pronta para aprovar, com dono e prazo.</div>
+              <p class="j-do">Canais, agentes e relatório no mesmo ciclo.</p>
+            </div>
+            <div class="j-step">
+              <span class="j-no">05</span>
+              <h4>Depois da entrega</h4>
+              <div class="j-feel"><b>O cliente sente</b>Pertencimento. O cuidado continua e a marca vira assunto entre pares.</div>
+              <p class="j-do">Rituais, follow-up e comunidade.</p>
+            </div>
+          </div>
+
+          <blockquote class="j-quote">Essência é o que permanece quando a campanha muda.</blockquote>
+          <p class="j-sign">Princípio EKKO · 09</p>
         </div>
       </div>
     </section>
@@ -3828,7 +3969,7 @@
         <div class="predict rv">
           <div class="predict-head">
             <p class="kicker">Receita previsível</p>
-            <p class="rev-note">Service as a Software · assinatura de nicho</p>
+            <p class="rev-note">Service as a Software · assinatura recorrente</p>
           </div>
           <h3 class="h3 predict-h">A conta fecha todo mês: base + novos − saídas.</h3>
           <p class="lead mt-24" style="max-width: 62ch;">O cliente assina a operação. A EKKO opera, mede e otimiza. A receita se repete enquanto o valor se repete — e cada canal novo vira uma camada de expansão.</p>
@@ -4028,19 +4169,19 @@
 
           <div class="niche-lang">
             <div class="nl">
-              <span>Saúde</span>
-              <h4>Cuidado e prova</h4>
-              <p>Confiança, acolhimento e resultado visível. A decisão passa por medo e desejo de cuidado.</p>
+              <span>Alto ticket</span>
+              <h4>Prova e reputação</h4>
+              <p>A decisão passa por confiança, risco percebido e retorno esperado.</p>
             </div>
             <div class="nl">
-              <span>Jurídico</span>
-              <h4>Autoridade e discrição</h4>
-              <p>Clareza, sigilo e reputação. A decisão passa por risco, tempo e confiança no advogado.</p>
-            </div>
-            <div class="nl">
-              <span>Contabilidade</span>
+              <span>Serviço recorrente</span>
               <h4>Previsibilidade e controle</h4>
-              <p>Proximidade, prova e tranquilidade. A decisão passa por organização e segurança fiscal.</p>
+              <p>A decisão passa por organização, continuidade e acompanhamento.</p>
+            </div>
+            <div class="nl">
+              <span>Compra consultiva</span>
+              <h4>Autoridade e clareza</h4>
+              <p>A decisão passa por tempo, comparação e relação com quem entrega.</p>
             </div>
           </div>
 

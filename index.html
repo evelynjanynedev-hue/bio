@@ -1128,6 +1128,51 @@
     }
     .v-sol strong { color: #E3BE8C; }
 
+    /* ---------- conexão · essência · objetividade ---------- */
+
+    .tri {
+      margin-top: clamp(40px, 5vw, 60px);
+      padding-top: 22px;
+      border-top: 1px solid var(--ink);
+    }
+    .tri-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .tri-head .kicker { margin: 0; }
+    .tri-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      border-top: 1px solid var(--line-strong);
+      margin-top: 18px;
+    }
+    .tri-item { padding: 18px 24px 0 0; border-right: 1px solid var(--line); min-width: 0; }
+    .tri-item:last-child { border-right: 0; padding-right: 0; }
+    .tri-no { font-family: var(--mono); font-size: 8px; letter-spacing: .14em; text-transform: uppercase; color: var(--bronze-deep); }
+    .tri-item h4 {
+      margin-top: 10px;
+      font-family: var(--display);
+      font-size: clamp(18px, 2vw, 23px);
+      font-weight: 600;
+      letter-spacing: -.03em;
+      line-height: 1.05;
+    }
+    .tri-item p { margin-top: 8px; font-size: 12.5px; line-height: 1.58; color: var(--muted); max-width: 34ch; }
+    .tri-close {
+      margin-top: 26px;
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: clamp(22px, 2.6vw, 32px);
+      line-height: 1.18;
+      letter-spacing: -.018em;
+      max-width: 46ch;
+      color: var(--ink);
+    }
+    .tri-close em { color: var(--bronze-deep); }
+
     /* ---------- tensões ---------- */
 
     .tensions {
@@ -2918,6 +2963,9 @@
       .hero-art { display: none; }
       .hero-top { flex-direction: column; gap: 6px; }
       .thesis { grid-template-columns: minmax(0, 1fr); gap: 26px; }
+      .tri-grid { grid-template-columns: minmax(0, 1fr); }
+      .tri-item { border-right: 0; padding: 16px 0; border-bottom: 1px solid var(--line); }
+      .tri-item:last-child { border-bottom: 0; }
       .founder { grid-template-columns: minmax(0, 1fr); gap: 30px; }
       .consciencia { grid-template-columns: minmax(0, 1fr); gap: 22px; }
       .icp-head { grid-template-columns: minmax(0, 1fr); align-items: start; }
@@ -3313,7 +3361,7 @@
               <p class="kicker">O que você valoriza</p>
               <h3 class="h3">Os maiores problemas do seu negócio, com a solução ao lado.</h3>
             </div>
-            <p class="valor-note">Você valoriza tempo, clareza e resultado. A EKKO entrega os três no mesmo sistema, com escopo, dono e leitura em cada ciclo.</p>
+            <p class="valor-note">Você valoriza tempo, clareza e resultado. A EKKO entrega os três no mesmo sistema, com o básico bem feito, processos claros e leitura em cada ciclo.</p>
           </div>
 
           <div class="valor-cols" aria-hidden="true">
@@ -3386,6 +3434,32 @@
               <li><span class="k">G</span><div><strong>Cintura</strong><p>A capacidade de absorver mudança e manter a forma.</p></div></li>
             </ul>
           </div>
+        </div>
+
+        <div class="tri rv">
+          <div class="tri-head">
+            <p class="kicker">Conexão · Essência · Objetividade</p>
+            <p class="rev-note">Três lentes · uma marca</p>
+          </div>
+          <h3 class="h3 mt-24" style="max-width: 42ch;">A marca inteira cabe em três perguntas.</h3>
+          <div class="tri-grid">
+            <div class="tri-item">
+              <span class="tri-no">01 · Conexão</span>
+              <h4>Onde a marca encontra a pessoa</h4>
+              <p>Tom, contexto e presença em cada ponto. A relação começa antes do clique e continua depois da entrega.</p>
+            </div>
+            <div class="tri-item">
+              <span class="tri-no">02 · Essência</span>
+              <h4>O que permanece</h4>
+              <p>Promessa, voz, critérios e limites. A identidade que sustenta a experiência quando o cenário muda.</p>
+            </div>
+            <div class="tri-item">
+              <span class="tri-no">03 · Objetividade</span>
+              <h4>O que o fato confirma</h4>
+              <p>Origem, dono e próximo passo. Cada decisão tem leitura, registro e critério.</p>
+            </div>
+          </div>
+          <blockquote class="tri-close">Conexão abre a relação. Essência sustenta a marca. <em>Objetividade</em> prova o valor.</blockquote>
         </div>
 
         <div class="thesis rv">
@@ -4342,7 +4416,7 @@
             <h2 class="h2">Chegamos com o trabalho <em>começado</em>.</h2>
           </div>
           <div class="rv" style="--i:1">
-            <p class="lead">Peças, playbooks e agentes chegam prontos para a sua realidade e se ajustam à sua essência. Você recebe operação, critério e registro desde as primeiras semanas.</p>
+            <p class="lead">Peças, playbooks e agentes chegam prontos para a sua realidade e se ajustam à sua essência. O básico bem feito, com processo claro, para você receber operação, critério e registro desde as primeiras semanas.</p>
           </div>
         </div>
 
@@ -4961,6 +5035,7 @@
           <p class="rev-note">Franquia por método · time enxuto</p>
         </div>
         <h3 class="h3" style="margin-top: 14px; max-width: 44ch;">Uma célula, um método, uma franquia.</h3>
+        <p class="lead mt-24" style="max-width: 66ch;">O básico bem feito vira processo. O processo claro vira método. O método vira célula replicável. É assim que a operação cresce com o mesmo padrão, em qualquer praça.</p>
         <div class="moat">
           <div class="moat-item rv">
             <span class="m-k">01</span>
@@ -4992,7 +5067,7 @@
           <div class="risk rv">
             <span class="r-k">Compromisso 01 · Clareza</span>
             <span class="risk-t">Você sabe o que entra, o que sai e o que é medido</span>
-            <p><b>Na prática:</b> escopo, indicadores e critério de leitura definidos antes do primeiro teste.</p>
+            <p><b>Na prática:</b> escopo, indicadores e critério de leitura definidos antes do primeiro teste. O básico bem feito, em cada etapa.</p>
           </div>
           <div class="risk rv" style="--i:1">
             <span class="r-k">Compromisso 02 · Cadência</span>
@@ -5007,14 +5082,46 @@
           <div class="risk rv" style="--i:3">
             <span class="r-k">Compromisso 04 · Continuidade</span>
             <span class="risk-t">O método fica com você</span>
-            <p><b>Na prática:</b> playbooks, memória e time treinado para sustentar a operação em cada ciclo.</p>
+            <p><b>Na prática:</b> playbooks, memória e processos claros para sustentar a operação e replicar o padrão em cada ciclo.</p>
           </div>
         </div>
 
         <div class="anchor-strip">
           <p><strong>Diagnóstico</strong> vira recorrência</p>
           <p><strong>Canal</strong> vira módulo</p>
+          <p><strong>Célula</strong> vira franquia</p>
           <p><strong>Comunidade</strong> vira indicação</p>
+        </div>
+
+        <div class="rev rv">
+          <div class="rev-head">
+            <p class="kicker">Arquitetura de escala</p>
+            <p class="rev-note">Capacidade por célula · exemplo</p>
+          </div>
+          <h3 class="h3 mt-24" style="max-width: 44ch;">Processo claro permite escala com o mesmo padrão.</h3>
+          <div class="rev-grid">
+            <div class="rev-item">
+              <span>1 célula</span>
+              <strong>20 contas</strong>
+              <p>Estrategista, operador e agentes com método versionado.</p>
+            </div>
+            <div class="rev-item">
+              <span>Ticket médio</span>
+              <strong>R$ 6k/mês</strong>
+              <p>Fee recorrente + módulos de canal por conta.</p>
+            </div>
+            <div class="rev-item">
+              <span>Receita por célula</span>
+              <strong>R$ 120k/mês</strong>
+              <p>1,44M/ano por célula, com o básico bem feito.</p>
+            </div>
+            <div class="rev-item">
+              <span>70 células</span>
+              <strong>R$ 100,8M/ano</strong>
+              <p>Escala por replicação de processo, método e rotina.</p>
+            </div>
+          </div>
+          <p class="rev-foot"><b>Como a conta fecha:</b> diagnóstico gera entrada, plano mensal sustenta recorrência, módulo de canal amplia ticket e a célula replicável multiplica capacidade. O processo claro é o que torna a escala possível.</p>
         </div>
       </div>
     </section>

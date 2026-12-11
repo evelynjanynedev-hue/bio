@@ -865,6 +865,180 @@
       color: var(--bronze-deep);
     }
 
+    .consciencia {
+      display: grid;
+      grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr);
+      gap: clamp(24px, 4vw, 56px);
+      align-items: start;
+      margin-top: clamp(36px, 5vw, 54px);
+      padding-top: 22px;
+      border-top: 1px solid var(--line-strong);
+    }
+    .consciencia-quote {
+      margin-top: 16px;
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: clamp(22px, 2.5vw, 31px);
+      line-height: 1.2;
+      letter-spacing: -.018em;
+      max-width: 30ch;
+      color: var(--ink);
+    }
+    .consciencia .chain { margin-top: 16px; }
+
+    .moat.fdiff { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .fdiff-quote {
+      margin-top: 22px;
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: clamp(21px, 2.3vw, 29px);
+      line-height: 1.22;
+      letter-spacing: -.018em;
+      max-width: 42ch;
+      color: var(--ink);
+    }
+    .fdiff-sign {
+      margin-top: 12px;
+      font-family: var(--mono);
+      font-size: 8.5px;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--faint);
+    }
+
+    /* ---------- cliente ideal ---------- */
+
+    .icp-band { --bronze-deep: #C99B62; --faint: #7C847A; }
+    .icp-head {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
+      gap: clamp(24px, 4vw, 56px);
+      align-items: end;
+      padding-top: 22px;
+      border-top: 1px solid var(--line-strong);
+    }
+    .icp-head .kicker { margin-bottom: 14px; }
+    .icp-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+      margin-top: clamp(28px, 4vw, 42px);
+    }
+    .icp {
+      background: var(--paper);
+      color: #111513;
+      padding: 22px 20px 24px;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+    }
+    .icp-k {
+      font-family: var(--mono);
+      font-size: 8px;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: #7A5528;
+    }
+    .icp h3 {
+      margin-top: 9px;
+      font-family: var(--display);
+      font-size: clamp(18px, 2vw, 22px);
+      font-weight: 600;
+      letter-spacing: -.03em;
+      line-height: 1.08;
+    }
+    .icp p {
+      margin-top: 8px;
+      font-size: 12px;
+      line-height: 1.55;
+      color: #4C514B;
+    }
+    .icp-why {
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(17, 21, 19, .18);
+      font-family: var(--mono);
+      font-size: 8px;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: #7A5528;
+    }
+    .icp-note {
+      margin-top: 18px;
+      font-family: var(--mono);
+      font-size: 8.5px;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--faint);
+    }
+    .icp-note b { color: var(--paper); font-weight: 500; }
+
+    /* ---------- tensões ---------- */
+
+    .tensions {
+      margin-top: clamp(40px, 5vw, 60px);
+      padding-top: 22px;
+      border-top: 1px solid var(--ink);
+    }
+    .tensions-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .tensions-head .kicker { margin: 0; }
+    .tensions-note {
+      font-family: var(--mono);
+      font-size: 8px;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--faint);
+    }
+    .tension-labels,
+    .tension-row {
+      display: grid;
+      grid-template-columns: 34px minmax(0, 1.05fr) minmax(0, 1.1fr) minmax(0, 1.1fr);
+      gap: 18px;
+      align-items: baseline;
+    }
+    .tension-labels {
+      margin-top: 18px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--line);
+      font-family: var(--mono);
+      font-size: 7.5px;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--faint);
+    }
+    .tension-row {
+      padding: 15px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .t-no { font-family: var(--mono); font-size: 8px; letter-spacing: .12em; color: var(--bronze-deep); }
+    .t-prob {
+      font-family: var(--display);
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: -.015em;
+      line-height: 1.25;
+      color: var(--ink);
+    }
+    .t-cost { font-size: 11.5px; line-height: 1.5; color: var(--muted); }
+    .t-fix {
+      font-family: var(--mono);
+      font-size: 8.5px;
+      letter-spacing: .07em;
+      line-height: 1.5;
+      text-transform: uppercase;
+      color: var(--forest);
+      border-left: 1px solid var(--bronze);
+      padding-left: 12px;
+    }
+
     /* ---------- diagnóstico ---------- */
 
     .steps {
@@ -1214,6 +1388,7 @@
       color: var(--paper);
     }
     .guard p { margin-top: 5px; font-size: 11.5px; line-height: 1.5; color: var(--muted); }
+    .guardrails.quad { grid-template-columns: repeat(4, minmax(0, 1fr)); }
     .ops-note {
       margin-top: 16px;
       font-family: var(--mono);
@@ -1816,6 +1991,250 @@
     .rev-foot { margin-top: 14px; font-size: 11.5px; line-height: 1.6; color: var(--muted); max-width: 78ch; }
     .rev-foot b { color: var(--ink); font-weight: 600; }
 
+    /* ---------- receita previsível ---------- */
+
+    .predict {
+      margin-top: clamp(40px, 5vw, 60px);
+      padding-top: 22px;
+      border-top: 1px solid var(--line-strong);
+    }
+    .predict-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .predict-head .kicker { margin: 0; }
+    .predict-h { margin-top: 14px; max-width: 46ch; }
+    .predict-eq {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1.1fr);
+      gap: 10px;
+      align-items: stretch;
+      margin-top: 22px;
+    }
+    .predict-eq > div {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      padding: 14px 14px 16px;
+      min-width: 0;
+    }
+    .predict-eq > i {
+      align-self: center;
+      font-style: normal;
+      font-family: var(--mono);
+      font-size: 13px;
+      color: var(--bronze-deep);
+    }
+    .predict-eq span {
+      display: block;
+      font-family: var(--mono);
+      font-size: 7.5px;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--faint);
+    }
+    .predict-eq strong {
+      display: block;
+      margin-top: 6px;
+      font-family: var(--display);
+      font-size: clamp(16px, 1.8vw, 22px);
+      font-weight: 600;
+      letter-spacing: -.03em;
+      line-height: 1;
+    }
+    .predict-eq small {
+      display: block;
+      margin-top: 5px;
+      font-family: var(--mono);
+      font-size: 7.5px;
+      letter-spacing: .04em;
+      color: var(--muted);
+    }
+    .predict-eq .eq-total {
+      background: var(--forest);
+      border-color: var(--forest);
+      color: var(--paper);
+    }
+    .predict-eq .eq-total span,
+    .predict-eq .eq-total small { color: #C9CFC5; }
+    .predict-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+      margin-top: 14px;
+    }
+    .predict-grid > div { background: var(--paper); padding: 14px 16px 16px; min-width: 0; }
+    .predict-grid span {
+      display: block;
+      font-family: var(--mono);
+      font-size: 7.5px;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--bronze-deep);
+    }
+    .predict-grid strong {
+      display: block;
+      margin-top: 6px;
+      font-family: var(--display);
+      font-size: clamp(18px, 2vw, 24px);
+      font-weight: 600;
+      letter-spacing: -.035em;
+      line-height: 1;
+    }
+    .predict-note {
+      margin-top: 14px;
+      font-size: 11.5px;
+      line-height: 1.6;
+      color: var(--muted);
+      max-width: 78ch;
+    }
+    .predict-note b { color: var(--ink); font-weight: 600; }
+
+    /* ---------- funil ---------- */
+
+    .funnel {
+      margin-top: clamp(40px, 5vw, 60px);
+      padding-top: 22px;
+      border-top: 1px solid var(--line-strong);
+    }
+    .funnel-head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; }
+    .funnel-head .kicker { margin: 0; }
+    .funnel-steps {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      border-top: 1px solid var(--ink);
+      margin-top: 20px;
+    }
+    .fstep { padding: 18px 16px 0 0; border-right: 1px solid var(--line); min-width: 0; }
+    .fstep:last-child { border-right: 0; padding-right: 0; }
+    .fstep .f-no { font-family: var(--mono); font-size: 8px; letter-spacing: .12em; color: var(--bronze-deep); }
+    .fstep h4 { margin-top: 10px; font-family: var(--display); font-size: 15px; font-weight: 600; letter-spacing: -.02em; }
+    .fstep p { margin-top: 6px; font-size: 11.5px; line-height: 1.5; color: var(--muted); }
+    .fstep .f-decide {
+      margin-top: 10px;
+      padding-top: 9px;
+      border-top: 1px solid var(--line);
+      font-family: var(--mono);
+      font-size: 7.5px;
+      letter-spacing: .06em;
+      line-height: 1.55;
+      text-transform: uppercase;
+      color: var(--bronze-deep);
+    }
+    .fstep .f-decide b { display: block; color: var(--forest); font-weight: 500; letter-spacing: .1em; margin-bottom: 3px; }
+
+    .human-decide {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+      margin-top: 22px;
+    }
+    .hd {
+      background: var(--paper);
+      padding: 14px 16px 15px;
+      display: grid;
+      grid-template-columns: 88px minmax(0, 1fr);
+      gap: 12px;
+      align-items: baseline;
+      min-width: 0;
+    }
+    .hd span { font-family: var(--mono); font-size: 8px; letter-spacing: .1em; text-transform: uppercase; color: var(--bronze-deep); }
+    .hd p { font-size: 11.5px; line-height: 1.5; color: var(--ink-soft); }
+
+    .niche-lang {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+      margin-top: 22px;
+    }
+    .nl { background: var(--paper); padding: 18px 16px 20px; min-width: 0; }
+    .nl span { font-family: var(--mono); font-size: 8px; letter-spacing: .14em; text-transform: uppercase; color: var(--bronze-deep); }
+    .nl h4 { margin-top: 8px; font-family: var(--display); font-size: 15px; font-weight: 600; letter-spacing: -.02em; }
+    .nl p { margin-top: 6px; font-size: 11.5px; line-height: 1.5; color: var(--muted); }
+
+    /* ---------- embaixadores ---------- */
+
+    .amb {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr);
+      gap: clamp(26px, 4vw, 54px);
+      align-items: start;
+      margin-top: clamp(40px, 5vw, 60px);
+      padding-top: 22px;
+      border-top: 1px solid var(--ink);
+    }
+    .amb-quote {
+      margin-top: 16px;
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: clamp(21px, 2.4vw, 30px);
+      line-height: 1.22;
+      letter-spacing: -.018em;
+      max-width: 30ch;
+      color: var(--ink);
+    }
+    .amb-list { border-top: 1px solid var(--line); }
+    .amb-item {
+      display: grid;
+      grid-template-columns: 86px minmax(0, 1fr);
+      gap: 14px;
+      padding: 13px 0;
+      border-bottom: 1px solid var(--line);
+      align-items: baseline;
+    }
+    .amb-item span {
+      font-family: var(--mono);
+      font-size: 8px;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--bronze-deep);
+    }
+    .amb-item p { font-size: 12px; line-height: 1.55; color: var(--muted); }
+
+    /* ---------- indicadores ---------- */
+
+    .ind {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      border-top: 1px solid var(--ink);
+      margin-top: 22px;
+    }
+    .ind-col { padding: 18px 30px 0 0; border-right: 1px solid var(--line); min-width: 0; }
+    .ind-col:last-child { border-right: 0; padding-right: 0; }
+    .ind-col h4 { margin-top: 8px; font-family: var(--display); font-size: 18px; font-weight: 600; letter-spacing: -.025em; }
+    .ind-col ul { margin-top: 10px; }
+    .ind-col li {
+      position: relative;
+      padding: 6px 0 6px 14px;
+      font-size: 12px;
+      line-height: 1.5;
+      color: var(--muted);
+    }
+    .ind-col li::before { content: ""; position: absolute; left: 0; top: 13px; width: 4px; height: 4px; background: var(--bronze); }
+    .ind-col li b { color: var(--ink); font-weight: 600; }
+
+    /* ---------- encantamento ---------- */
+
+    .enc {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      border-top: 1px solid var(--ink);
+      margin-top: 22px;
+    }
+    .enc-item { padding: 16px 20px 0 0; border-right: 1px solid var(--line); min-width: 0; }
+    .enc-item:last-child { border-right: 0; padding-right: 0; }
+    .enc-item .e-no { font-family: var(--mono); font-size: 8px; letter-spacing: .12em; color: var(--bronze-deep); }
+    .enc-item h4 { margin-top: 9px; font-family: var(--display); font-size: 15px; font-weight: 600; letter-spacing: -.02em; }
+    .enc-item p { margin-top: 6px; font-size: 11.5px; line-height: 1.5; color: var(--muted); }
+
     .chan-note {
       display: grid;
       grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr);
@@ -2324,6 +2743,10 @@
       .report-col + .report-col { border-left: 0; padding-left: 0; border-top: 1px solid var(--line); }
       .integrations { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .moat, .rev-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .moat.fdiff { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .funnel-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .fstep { border-bottom: 1px solid var(--line); padding-bottom: 16px; }
+      .fstep:nth-child(2n) { border-right: 0; padding-right: 0; }
     }
 
     @media (max-width: 760px) {
@@ -2333,6 +2756,39 @@
       .hero-top { flex-direction: column; gap: 6px; }
       .thesis { grid-template-columns: minmax(0, 1fr); gap: 26px; }
       .founder { grid-template-columns: minmax(0, 1fr); gap: 30px; }
+      .consciencia { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+      .icp-head { grid-template-columns: minmax(0, 1fr); align-items: start; }
+      .icp-grid { grid-template-columns: minmax(0, 1fr); }
+      .tension-labels { display: none; }
+      .tension-row { grid-template-columns: 24px minmax(0, 1fr); gap: 6px 12px; }
+      .t-no { grid-row: 1 / span 3; }
+      .t-fix { border-left: 0; padding-left: 0; }
+      .predict-eq { grid-template-columns: minmax(0, 1fr); }
+      .predict-eq > i { display: none; }
+      .predict-eq > div:nth-child(3)::before,
+      .predict-eq > div:nth-child(5)::before,
+      .predict-eq > div:nth-child(7)::before {
+        display: block;
+        margin-bottom: 5px;
+        font-family: var(--mono);
+        font-size: 12px;
+        color: var(--bronze-deep);
+      }
+      .predict-eq > div:nth-child(3)::before { content: "+"; }
+      .predict-eq > div:nth-child(5)::before { content: "−"; }
+      .predict-eq > div:nth-child(7)::before { content: "="; }
+      .predict-eq > div.eq-total::before { color: #E7C9A3; }
+      .funnel-steps { grid-template-columns: minmax(0, 1fr); }
+      .fstep { border-right: 0; padding: 16px 0; }
+      .fstep:last-child { border-bottom: 0; }
+      .human-decide, .niche-lang { grid-template-columns: minmax(0, 1fr); }
+      .amb { grid-template-columns: minmax(0, 1fr); gap: 26px; }
+      .ind { grid-template-columns: minmax(0, 1fr); }
+      .ind-col { border-right: 0; padding: 16px 0 18px; border-bottom: 1px solid var(--line); }
+      .ind-col:last-child { border-bottom: 0; }
+      .enc { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .enc-item { padding-bottom: 16px; }
+      .enc-item:nth-child(2n) { border-right: 0; padding-right: 0; }
       .traj li { grid-template-columns: 58px minmax(0, 1fr); gap: 12px; }
       .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .stat { border-bottom: 1px solid var(--line); padding-top: 13px; padding-bottom: 12px; }
@@ -2349,6 +2805,7 @@
       .flow4-item:last-child { border-bottom: 0; }
       .flow4-item::after { right: 0; top: 16px; }
       .guardrails { grid-template-columns: minmax(0, 1fr); }
+      .guardrails.quad { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .loop-steps { grid-template-columns: minmax(0, 1fr); }
       .loop-step { border-right: 0; border-bottom: 1px solid var(--line); }
       .loop-step:last-child { border-bottom: 0; }
@@ -2414,7 +2871,14 @@
       .kpi:nth-child(3) { border-bottom: 1px solid var(--line); }
       .kpi:last-child { border-bottom: 0; }
       .integrations { grid-template-columns: minmax(0, 1fr); }
+      .guardrails.quad { grid-template-columns: minmax(0, 1fr); }
       .moat, .rev-grid, .risks { grid-template-columns: minmax(0, 1fr); }
+      .moat.fdiff { grid-template-columns: minmax(0, 1fr); }
+      .predict-grid { grid-template-columns: minmax(0, 1fr); }
+      .enc { grid-template-columns: minmax(0, 1fr); }
+      .enc-item { border-right: 0; border-bottom: 1px solid var(--line); padding: 14px 0; }
+      .enc-item:last-child { border-bottom: 0; }
+      .hd { grid-template-columns: minmax(0, 1fr); gap: 4px; }
       .foot-grid { grid-template-columns: minmax(0, 1fr); }
       .foot-word { font-size: 23vw; }
       .out-grid { grid-template-columns: minmax(0, 1fr); }
@@ -2551,53 +3015,53 @@
 
       <div class="shell">
         <div class="hero-top">
-          <p class="kicker">EKKO Tech · Ecossistema de crescimento</p>
+          <p class="kicker">EKKO · Receita previsível para saúde, jurídico e contabilidade</p>
           <p class="kicker hero-loc">Brasil · 2026</p>
         </div>
 
         <h1 class="hero-title" id="heroTitle">
-          <span class="ln" style="--i:0">Negócios com direção.</span>
-          <span class="ln" style="--i:1">Estratégia que <em>conecta</em>.</span>
-          <span class="ln" style="--i:2">Tecnologia com <em>propósito</em>.</span>
+          <span class="ln" style="--i:0">Receita previsível.</span>
+          <span class="ln" style="--i:1">Leads que <em>valem</em>.</span>
+          <span class="ln" style="--i:2">Sua marca no <em>centro</em>.</span>
         </h1>
 
         <div class="hero-foot">
           <div>
-            <p class="hero-lead">Extraímos a essência da sua empresa, conectamos cada canal à conversa certa e operamos um sistema que aprende com os fatos. O diagnóstico vem primeiro. A escala vem depois.</p>
+            <p class="hero-lead">A EKKO lê o motivo no diagnóstico, organiza a operação e assume a aquisição como assinatura mensal. Para clínicas, escritórios de advocacia e contabilidade que já entregam resultado.</p>
             <div class="hero-ctas">
-              <a class="btn btn-solid" href="#comece">Agendar diagnóstico <span class="ar" aria-hidden="true">→</span></a>
-              <a class="btn" href="#operacao">Ver a operação <span class="ar" aria-hidden="true">↘</span></a>
+              <a class="btn btn-solid" data-link="whatsapp" href="#comece">Aplicar ao diagnóstico <span class="ar" aria-hidden="true">→</span></a>
+              <a class="btn" href="#escala">Ver a conta da recorrência <span class="ar" aria-hidden="true">↘</span></a>
             </div>
-            <p class="hero-note">Duas semanas de diagnóstico · crédito integral no plano</p>
+            <p class="hero-note">Diagnóstico R$ 3.500 · duas semanas · crédito integral no plano</p>
           </div>
 
           <div class="brief" aria-label="O que você encontra">
             <div class="brief-row">
               <span class="b-no">01</span>
               <div>
-                <strong>Diagnóstico antes da estratégia</strong>
-                <p>Duas semanas para ler a operação, os dados e a voz do cliente.</p>
+                <strong>Diagnóstico do motivo</strong>
+                <p>Duas semanas para revelar a causa antes de qualquer campanha.</p>
               </div>
             </div>
             <div class="brief-row">
               <span class="b-no">02</span>
               <div>
-                <strong>Agentes treinados na sua essência</strong>
-                <p>Grok analisa, Hermes executa, o humano decide o sensível.</p>
+                <strong>Assinatura mensal</strong>
+                <p>Fee claro, escopo à vista e otimização a cada ciclo.</p>
               </div>
             </div>
             <div class="brief-row">
               <span class="b-no">03</span>
               <div>
-                <strong>Preço por canal, margem por canal</strong>
-                <p>Cada frente com fee, verba e régua de retorno à vista.</p>
+                <strong>Leads qualificados</strong>
+                <p>Intenção, poder de compra e aderência ao seu serviço.</p>
               </div>
             </div>
             <div class="brief-row">
               <span class="b-no">04</span>
               <div>
-                <strong>Relatório de otimização a cada ciclo</strong>
-                <p>O que mudou, o que aprendemos e o que testamos agora.</p>
+                <strong>Receita que se repete</strong>
+                <p>Base recorrente, expansão por canal e relatório mensal.</p>
               </div>
             </div>
           </div>
@@ -2609,8 +3073,8 @@
             <strong>14 dias</strong>
           </div>
           <div class="stat">
-            <span class="kicker">Camadas integradas</span>
-            <strong>7 camadas</strong>
+            <span class="kicker">Nichos</span>
+            <strong>3 frentes</strong>
           </div>
           <div class="stat">
             <span class="kicker">Ciclo mínimo</span>
@@ -2634,6 +3098,43 @@
         </div>
       </div>
     </div>
+
+    <section class="sec band-forest icp-band" id="para-quem" aria-labelledby="icpTitle">
+      <div class="shell">
+        <div class="icp-head">
+          <div class="rv">
+            <p class="kicker">Cliente ideal</p>
+            <h2 class="h2" id="icpTitle">Feito para negócios de <em>alto ticket</em>.</h2>
+          </div>
+          <div class="rv" style="--i:1">
+            <p class="lead">Ticket alto, decisão de confiança e receita recorrente. Nesses negócios, um lead perdido custa milhares e o sistema se paga no primeiro mês.</p>
+          </div>
+        </div>
+
+        <div class="icp-grid">
+          <article class="icp rv">
+            <span class="icp-k">01 · Saúde</span>
+            <h3>Clínicas de alto ticket</h3>
+            <p>Estética avançada, odontologia, medicina integrativa e especialidades. Cada paciente vale de R$ 3k a R$ 50k.</p>
+            <span class="icp-why">Um lead qualificado paga o mês</span>
+          </article>
+          <article class="icp rv" style="--i:1">
+            <span class="icp-k">02 · Jurídico</span>
+            <h3>Advocacia empresarial</h3>
+            <p>Escritórios de 5 a 50 advogados, com assessoria mensal e causas de ticket alto. A reputação abre a porta.</p>
+            <span class="icp-why">Um cliente fechado paga o ano</span>
+          </article>
+          <article class="icp rv" style="--i:2">
+            <span class="icp-k">03 · Contabilidade</span>
+            <h3>Contabilidade consultiva</h3>
+            <p>Escritórios com 100 a 2.000 clientes, receita recorrente e operação de retenção. A previsibilidade nasce no modelo.</p>
+            <span class="icp-why">A recorrência já existe; falta escala</span>
+          </article>
+        </div>
+
+        <p class="icp-note"><b>Por que esses três:</b> o cliente vale milhares, a compra passa por confiança e a operação vive de follow-up. É onde o diagnóstico encontra a maior margem por lead.</p>
+      </div>
+    </section>
 
     <section class="sec" id="essencia" data-nav>
       <div class="shell">
@@ -2701,6 +3202,20 @@
             </ul>
             <div class="traj-chain" aria-label="Repertório">
               <b>Artes</b><i>·</i><b>Filosofia</b><i>·</i><b>Neurociência</b><i>·</i><b>Algoritmos</b>
+            </div>
+          </div>
+        </div>
+
+        <div class="consciencia rv">
+          <div>
+            <p class="kicker">Empreender é consciência</p>
+            <blockquote class="consciencia-quote">Crescer é se tornar capaz de sustentar aquilo que você quer construir.</blockquote>
+            <p class="thesis-cite">Evelyn · fundadora da EKKO</p>
+          </div>
+          <div>
+            <p class="thesis-note">A empresa cresce na medida em que o fundador cresce. O mesmo movimento que organiza uma pessoa organiza uma operação: observar, entender, estruturar, testar, aprender, corrigir e escalar.</p>
+            <div class="chain" aria-label="Ciclo de consciência">
+              <b>Observar</b><i>→</i><b>Entender</b><i>→</i><b>Estruturar</b><i>→</i><b>Testar</b><i>→</i><b>Aprender</b><i>→</i><b>Corrigir</b><i>→</i><b>Escalar</b>
             </div>
           </div>
         </div>
@@ -2832,6 +3347,59 @@
               <li><span class="k">02</span><div><strong>Experimento</strong><p>A hipótese com leitura mais rápida e barata.</p></div></li>
               <li><span class="k">03</span><div><strong>Leitura</strong><p>O número que confirma, corrige ou derruba a tese.</p></div></li>
             </ul>
+          </div>
+        </div>
+
+        <div class="tensions rv">
+          <div class="tensions-head">
+            <p class="kicker">Sete tensões</p>
+            <p class="tensions-note">Tensão · custo · causa · princípio</p>
+          </div>
+          <p class="lead mt-24" style="max-width: 64ch;">A empresa tem psique: padrões, crenças, gargalos e mecanismos de proteção. O diagnóstico lê cada tensão como hipótese, e cada hipótese vira experimento.</p>
+          <div class="tension-labels" aria-hidden="true">
+            <span></span><span>Tensão</span><span>Custo</span><span>Princípio</span>
+          </div>
+          <div class="tension-row">
+            <span class="t-no">01</span>
+            <span class="t-prob">Falta de clareza</span>
+            <span class="t-cost">Ambiguidade gera desgaste. A comunicação nebulosa cobra o preço em retrabalho.</span>
+            <span class="t-fix">Processos e acordos claros</span>
+          </div>
+          <div class="tension-row">
+            <span class="t-no">02</span>
+            <span class="t-prob">Dependência de sistemas</span>
+            <span class="t-cost">Sistemas podem desumanizar quando a tecnologia fica acima das pessoas.</span>
+            <span class="t-fix">Tecnologia que amplia autonomia</span>
+          </div>
+          <div class="tension-row">
+            <span class="t-no">03</span>
+            <span class="t-prob">Falta de reconhecimento</span>
+            <span class="t-cost">Valor precisa ser percebido. A cultura baseada em ego apaga o time.</span>
+            <span class="t-fix">Métricas + reconhecimento</span>
+          </div>
+          <div class="tension-row">
+            <span class="t-no">04</span>
+            <span class="t-prob">Desorganização</span>
+            <span class="t-cost">Caos consome energia. A operação improvisada transforma o dia em incêndio.</span>
+            <span class="t-fix">Estrutura e processos</span>
+          </div>
+          <div class="tension-row">
+            <span class="t-no">05</span>
+            <span class="t-prob">Falta de autonomia</span>
+            <span class="t-cost">Dependência limita crescimento. O controle excessivo centraliza a decisão e trava a escala.</span>
+            <span class="t-fix">Autonomia com responsabilidade</span>
+          </div>
+          <div class="tension-row">
+            <span class="t-no">06</span>
+            <span class="t-prob">Comunicação ruim</span>
+            <span class="t-cost">Silêncio cria interpretações. A cultura de medo esconde o erro que precisava aparecer.</span>
+            <span class="t-fix">Transparência</span>
+          </div>
+          <div class="tension-row">
+            <span class="t-no">07</span>
+            <span class="t-prob">Decisões fora de contexto</span>
+            <span class="t-cost">Execução no automático. A obediência cega entrega a tarefa e perde o motivo.</span>
+            <span class="t-fix">Pessoas entendendo o porquê</span>
           </div>
         </div>
       </div>
@@ -2987,6 +3555,42 @@
           </div>
           <p class="ops-note">Demonstração do fluxo. Números ilustrativos; a operação real nasce do diagnóstico.</p>
         </div>
+
+        <div class="mt-56">
+          <div class="split split--wide">
+            <div class="rv">
+              <p class="kicker">Service as a Software</p>
+              <h3 class="h3 mt-24">O serviço roda como software. O critério continua humano.</h3>
+            </div>
+            <div class="rv" style="--i:1">
+              <p class="lead">Um time enxuto opera agentes, playbooks e dados. O cliente recebe o trabalho pronto para aprovar e acompanhar; cada aprovação alimenta o próximo ciclo.</p>
+            </div>
+          </div>
+          <div class="guardrails quad" style="margin-top: 22px;">
+            <div class="guard"><span class="g-no">01</span><h4>Skill</h4><p>O que o agente sabe fazer, escrito e versionado.</p></div>
+            <div class="guard"><span class="g-no">02</span><h4>Soul</h4><p>Como ele se comporta: tom, limites e critério.</p></div>
+            <div class="guard"><span class="g-no">03</span><h4>Loop</h4><p>O que ele repete, mede e melhora a cada volta.</p></div>
+            <div class="guard"><span class="g-no">04</span><h4>Aprovação</h4><p>O que o humano decide antes de publicar.</p></div>
+          </div>
+        </div>
+
+        <div class="mt-56">
+          <div class="split split--wide">
+            <div class="rv">
+              <p class="kicker">Time de desenvolvimento</p>
+              <h3 class="h3 mt-24">Quatro funções, um sistema enxuto.</h3>
+            </div>
+            <div class="rv" style="--i:1">
+              <p class="lead">Pesquisa, engenharia, estratégia e relação. O time cresce por função e por célula, com o método como base replicável.</p>
+            </div>
+          </div>
+          <div class="guardrails quad" style="margin-top: 22px;">
+            <div class="guard"><span class="g-no">01</span><h4>Pesquisador quantitativo</h4><p>Python, estatística e experimentos. Transforma conversa e CRM em hipótese testável.</p></div>
+            <div class="guard"><span class="g-no">02</span><h4>Engenheiro de agentes</h4><p>Skills, memória e loop. Mantém Grok e Hermes em operação.</p></div>
+            <div class="guard"><span class="g-no">03</span><h4>Estrategista de canais</h4><p>Mídia, oferta e leitura de algoritmo.</p></div>
+            <div class="guard"><span class="g-no">04</span><h4>Operador de relação</h4><p>Atendimento, follow-up e voz da marca.</p></div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -3141,10 +3745,10 @@
             </div>
 
             <div class="ctrl">
-              <div class="ctrl-top"><span class="lbl">Fee do plano</span><output id="feeVal">R$ 12.000</output></div>
+              <div class="ctrl-top"><span class="lbl">Fee do plano</span><output id="feeVal">R$ 7.500</output></div>
               <div class="fee-toggle" role="group" aria-label="Fee do plano">
-                <button class="fee-btn" type="button" data-fee="7000">Estrutura · 7k</button>
-                <button class="fee-btn on" type="button" data-fee="12000">Ecossistema · 12k</button>
+                <button class="fee-btn" type="button" data-fee="4500">Estrutura · 4,5k</button>
+                <button class="fee-btn on" type="button" data-fee="7500">Ecossistema · 7,5k</button>
               </div>
             </div>
           </div>
@@ -3219,6 +3823,48 @@
             <div><span>02</span>Verba de mídia, fee e entrega aparecem separados.</div>
             <div><span>03</span>Cada canal responde pela própria conta.</div>
           </div>
+        </div>
+
+        <div class="predict rv">
+          <div class="predict-head">
+            <p class="kicker">Receita previsível</p>
+            <p class="rev-note">Service as a Software · assinatura de nicho</p>
+          </div>
+          <h3 class="h3 predict-h">A conta fecha todo mês: base + novos − saídas.</h3>
+          <p class="lead mt-24" style="max-width: 62ch;">O cliente assina a operação. A EKKO opera, mede e otimiza. A receita se repete enquanto o valor se repete — e cada canal novo vira uma camada de expansão.</p>
+
+          <div class="predict-eq">
+            <div>
+              <span>Base recorrente</span>
+              <strong>R$ 75k</strong>
+              <small>10 clientes × R$ 7,5k</small>
+            </div>
+            <i>+</i>
+            <div>
+              <span>Novos no mês</span>
+              <strong>R$ 15k</strong>
+              <small>2 clientes × R$ 7,5k</small>
+            </div>
+            <i>−</i>
+            <div>
+              <span>Saídas</span>
+              <strong>R$ 7,5k</strong>
+              <small>1 cliente</small>
+            </div>
+            <i>=</i>
+            <div class="eq-total">
+              <span>Próximo mês</span>
+              <strong>R$ 82,5k</strong>
+              <small>R$ 990k/ano</small>
+            </div>
+          </div>
+
+          <div class="predict-grid">
+            <div><span>12 clientes</span><strong>R$ 1,08M/ano</strong></div>
+            <div><span>56 clientes</span><strong>R$ 5,04M/ano</strong></div>
+            <div><span>112 clientes</span><strong>R$ 10,08M/ano</strong></div>
+          </div>
+          <p class="predict-note">Conta de tabela do Ecossistema (R$ 7.500/mês). <b>Cada cliente adicional soma R$ 90 mil de recorrência anual.</b> A meta de 2027 se constrói cliente a cliente, com implantação inclusa e time enxuto.</p>
         </div>
       </div>
     </section>
@@ -3321,12 +3967,93 @@
         </div>
 
         <div class="chan-note">
-          <p><strong>Como o plano combina os canais:</strong> os módulos avulsos somam R$ 16.500/mês. O plano Estrutura (R$ 7.000) combina 2 canais + CRM + relatório. O Ecossistema (R$ 12.000) combina 4 canais + comunidade + agentes + relatório. A verba de mídia entra separada, paga direto à plataforma.</p>
+          <p><strong>Como o plano combina os canais:</strong> os módulos de canal entram sob medida. O plano Estrutura (R$ 4.500) combina 2 canais + CRM + relatório. O Ecossistema (R$ 7.500) combina 4 canais + comunidade + agentes + relatório. A verba de mídia entra separada, paga direto à plataforma.</p>
           <div class="margin-rules">
             <div><span>01</span><strong>CAC ≤ 50% da margem por venda.</strong></div>
             <div><span>02</span><strong>Payback no primeiro ciclo.</strong></div>
             <div><span>03</span><strong>LTV/CAC de 3 ou mais.</strong></div>
             <div><span>04</span><strong>Canal acima da régua entra em revisão na semana.</strong></div>
+          </div>
+        </div>
+
+        <div class="funnel rv">
+          <div class="funnel-head">
+            <p class="kicker">Funil de conversão</p>
+            <p class="rev-note">Canal → conversa → venda → relação → dado</p>
+          </div>
+          <h3 class="h3 mt-24" style="max-width: 40ch;">Do canal à conversa, tudo se conecta.</h3>
+          <p class="lead mt-24" style="max-width: 66ch;">Cada canal aponta para uma página que responde à intenção daquele canal. O atendimento continua a promessa, o follow-up mantém a conversa viva e o dado volta para ajustar o próximo ciclo.</p>
+
+          <div class="funnel-steps">
+            <div class="fstep">
+              <span class="f-no">01</span>
+              <h4>Canal</h4>
+              <p>Google, Meta, LinkedIn, SEO e indicação. Cada frente com intenção, custo e promessa próprios.</p>
+              <div class="f-decide"><b>Humano decide</b>Qual intenção comprar e qual prova entra na peça.</div>
+            </div>
+            <div class="fstep">
+              <span class="f-no">02</span>
+              <h4>Atendimento</h4>
+              <p>Resposta em minutos, com contexto, nome e próximo passo. O lead sente que falou com a marca.</p>
+              <div class="f-decide"><b>Humano decide</b>Quando assumir a conversa e como conduzir o sensível.</div>
+            </div>
+            <div class="fstep">
+              <span class="f-no">03</span>
+              <h4>Conversão</h4>
+              <p>Diagnóstico da necessidade, oferta clara e agenda com data. A decisão fica registrada.</p>
+              <div class="f-decide"><b>Humano decide</b>Qual exceção abrir e qual acordo fecha.</div>
+            </div>
+            <div class="fstep">
+              <span class="f-no">04</span>
+              <h4>Relação</h4>
+              <p>Follow-up com motivo e contexto. O loop de nutrição acompanha o tempo de cada decisão.</p>
+              <div class="f-decide"><b>Humano decide</b>O tom, o limite e a hora de reaproximar.</div>
+            </div>
+            <div class="fstep">
+              <span class="f-no">05</span>
+              <h4>Aprendizado</h4>
+              <p>Cada conversa volta para o CRM e vira hipótese do próximo ciclo. O sistema melhora com o uso.</p>
+              <div class="f-decide"><b>Humano decide</b>Qual hipótese sobe e qual padrão vira playbook.</div>
+            </div>
+          </div>
+
+          <div class="human-decide">
+            <div class="hd"><span>Google Search</span><p>Comprar a intenção certa e escrever a promessa que merece o clique.</p></div>
+            <div class="hd"><span>Meta Ads</span><p>Escolher o desejo que move e a prova que sustenta a oferta.</p></div>
+            <div class="hd"><span>LinkedIn</span><p>Definir o decisor e a conversa que abre a relação.</p></div>
+            <div class="hd"><span>SEO &amp; conteúdo</span><p>Escolher a pergunta pública que merece uma resposta própria.</p></div>
+            <div class="hd"><span>Indicação</span><p>Cultivar a relação e reconhecer quem indica.</p></div>
+            <div class="hd"><span>WhatsApp &amp; CRM</span><p>Saber quando o humano assume e como o follow-up continua.</p></div>
+          </div>
+
+          <div class="niche-lang">
+            <div class="nl">
+              <span>Saúde</span>
+              <h4>Cuidado e prova</h4>
+              <p>Confiança, acolhimento e resultado visível. A decisão passa por medo e desejo de cuidado.</p>
+            </div>
+            <div class="nl">
+              <span>Jurídico</span>
+              <h4>Autoridade e discrição</h4>
+              <p>Clareza, sigilo e reputação. A decisão passa por risco, tempo e confiança no advogado.</p>
+            </div>
+            <div class="nl">
+              <span>Contabilidade</span>
+              <h4>Previsibilidade e controle</h4>
+              <p>Proximidade, prova e tranquilidade. A decisão passa por organização e segurança fiscal.</p>
+            </div>
+          </div>
+
+          <p class="ops-note" style="color: var(--faint); margin-top: 16px;">Atenção, memória e confiança decidem antes da razão. O canal certo fala com o comportamento; a conversa certa sustenta a escolha.</p>
+        </div>
+
+        <div class="split split--wide mt-56">
+          <div class="rv">
+            <p class="kicker">Comportamento de mercado</p>
+            <h3 class="h3 mt-24">O algoritmo distribui atenção. A neurociência explica a escolha.</h3>
+          </div>
+          <div class="rv" style="--i:1">
+            <p class="lead">Google premia intenção; Meta premia retenção; LinkedIn premia autoridade; a indicação premia confiança. A EKKO lê o padrão de cada plataforma e desenha a conversa que o comportamento pede.</p>
           </div>
         </div>
       </div>
@@ -3423,6 +4150,74 @@
             <span class="tg-k">Conteúdo</span>
             <ul><li>Notion</li><li>Drive</li><li>WordPress</li><li>Webflow</li></ul>
           </div>
+        </div>
+
+        <div class="amb rv">
+          <div>
+            <p class="kicker">Embaixadores da sua marca</p>
+            <h3 class="h3 mt-24">O cliente sente quando a marca está presente.</h3>
+            <blockquote class="amb-quote">A EKKO fala como a sua marca. Cada peça, cada resposta e cada conversa carrega a sua voz.</blockquote>
+            <p class="thesis-note">A tecnologia assume o repetitivo. O humano assume o que importa. É assim que o atendimento continua humano em escala.</p>
+          </div>
+          <div class="amb-list">
+            <div class="amb-item"><span>Voz</span><p>Escrevemos e respondemos com o seu tom, o seu vocabulário e os seus limites.</p></div>
+            <div class="amb-item"><span>Discrição</span><p>O que é sensível passa por gente. O sigilo é parte do método.</p></div>
+            <div class="amb-item"><span>Orgulho</span><p>Representar a sua marca é um papel que o time assume por inteiro, com orgulho de vestir a camisa.</p></div>
+            <div class="amb-item"><span>Presença</span><p>O cliente reconhece a marca no primeiro “olá” e no follow-up mais discreto.</p></div>
+          </div>
+        </div>
+
+        <p class="kicker mt-56">Encantamento &amp; recorrência</p>
+        <h3 class="h3 mt-24" style="max-width: 38ch;">Vender de novo é consequência de encantar.</h3>
+        <p class="lead mt-24" style="max-width: 62ch;">A venda recorrente nasce de quatro movimentos que se repetem. O cliente sente o padrão, reconhece a marca e volta.</p>
+        <div class="enc">
+          <div class="enc-item rv">
+            <span class="e-no">01</span>
+            <h4>Promessa</h4>
+            <p>O primeiro contato já entrega o padrão da marca.</p>
+          </div>
+          <div class="enc-item rv" style="--i:1">
+            <span class="e-no">02</span>
+            <h4>Prova</h4>
+            <p>O resultado aparece antes do discurso de venda.</p>
+          </div>
+          <div class="enc-item rv" style="--i:2">
+            <span class="e-no">03</span>
+            <h4>Ritual</h4>
+            <p>Um marco de cuidado que se repete e cria memória.</p>
+          </div>
+          <div class="enc-item rv" style="--i:3">
+            <span class="e-no">04</span>
+            <h4>Indicação</h4>
+            <p>O cliente encantado apresenta a marca.</p>
+          </div>
+        </div>
+
+        <p class="kicker mt-56">O site como base de conversão</p>
+        <h3 class="h3 mt-24" style="max-width: 44ch;">Cada canal aponta para uma página que responde à intenção dele.</h3>
+        <p class="lead mt-24" style="max-width: 62ch;">O anúncio compra a atenção. A página sustenta a promessa. A conversa fecha. O CRM registra e devolve o aprendizado.</p>
+
+        <div class="flow4" style="margin-top: 30px;">
+          <article class="flow4-item rv">
+            <span class="f-no">01</span>
+            <h4>Anúncio</h4>
+            <p>A promessa que fez o clique acontecer.</p>
+          </article>
+          <article class="flow4-item rv" style="--i:1">
+            <span class="f-no">02</span>
+            <h4>Página</h4>
+            <p>A mesma promessa, com prova, oferta e próximo passo.</p>
+          </article>
+          <article class="flow4-item rv" style="--i:2">
+            <span class="f-no">03</span>
+            <h4>Conversa</h4>
+            <p>Atendimento em minutos, com contexto e nome.</p>
+          </article>
+          <article class="flow4-item rv" style="--i:3">
+            <span class="f-no">04</span>
+            <h4>CRM</h4>
+            <p>O registro que transforma conversa em aprendizado.</p>
+          </article>
         </div>
       </div>
     </section>
@@ -3525,6 +4320,29 @@
             <blockquote class="quote" style="max-width: 26ch;">O financeiro é o tribunal. O experimento é o juiz. O relatório é a linguagem.<cite>Princípio EKKO · 08</cite></blockquote>
           </div>
         </div>
+
+        <div class="ind rv">
+          <div class="ind-col">
+            <p class="kicker">Indicadores de entrada</p>
+            <h4>O resultado que aparece no caixa.</h4>
+            <ul>
+              <li><b>Receita fechada</b> — o que entrou, com origem e canal.</li>
+              <li><b>CAC e LTV</b> — o custo de adquirir e o valor de reter.</li>
+              <li><b>Margem por canal</b> — a rentabilidade de cada frente.</li>
+              <li><b>Churn e expansão</b> — o que sai e o que cresce dentro da base.</li>
+            </ul>
+          </div>
+          <div class="ind-col">
+            <p class="kicker">Indicadores de caminho</p>
+            <h4>O sinal que avisa antes.</h4>
+            <ul>
+              <li><b>Leads qualificados</b> — intenção, poder de compra e aderência.</li>
+              <li><b>Tempo de primeira resposta</b> — o relógio da conversão.</li>
+              <li><b>Reuniões e comparecimento</b> — a ponte entre interesse e decisão.</li>
+              <li><b>Propostas e follow-ups</b> — o ritmo do encantamento e da venda.</li>
+            </ul>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -3592,8 +4410,8 @@
             </div>
             <h3>Diagnóstico</h3>
             <p class="plan-for">Para ler a operação e decidir a rota com contexto.</p>
-            <div class="price"><strong>R$ 12.000</strong><span>único</span></div>
-            <p class="setup">Pagamento único · 2 semanas</p>
+            <div class="price"><strong>R$ 3.500</strong><span>único</span></div>
+            <p class="setup">Pagamento único · 2 semanas · crédito integral</p>
             <ul>
               <li>Imersão com liderança e operação</li>
               <li>Mapa de causa raiz, canais, dados e voz do cliente</li>
@@ -3610,8 +4428,8 @@
             </div>
             <h3>Estrutura &amp; Operação</h3>
             <p class="plan-for">Para empresas que já vendem e querem previsibilidade.</p>
-            <div class="price"><strong>R$ 7.000</strong><span>/mês</span></div>
-            <p class="setup">Setup a partir de R$ 25.000</p>
+            <div class="price"><strong>R$ 4.500</strong><span>/mês</span></div>
+            <p class="setup">Implantação inclusa · ciclo de 3 meses</p>
             <ul>
               <li>Posicionamento, oferta e voz</li>
               <li>2 canais de aquisição com leitura semanal</li>
@@ -3629,8 +4447,8 @@
             </div>
             <h3>Ecossistema Completo</h3>
             <p class="plan-for">Para operar marca, canais, agentes e dados como um sistema.</p>
-            <div class="price"><strong>R$ 12.000</strong><span>/mês</span></div>
-            <p class="setup">Setup a partir de R$ 40.000</p>
+            <div class="price"><strong>R$ 7.500</strong><span>/mês</span></div>
+            <p class="setup">Implantação inclusa · ciclo de 3 meses</p>
             <ul>
               <li>Tudo do Estrutura &amp; Operação</li>
               <li>4 canais + comunidade e conteúdo</li>
@@ -3644,15 +4462,15 @@
         </div>
 
         <div class="terms">
-          <div class="term"><span class="t-k">Crédito do diagnóstico</span><p>R$ 12.000 abatidos no primeiro mês do plano.</p></div>
+          <div class="term"><span class="t-k">Crédito do diagnóstico</span><p>R$ 3.500 abatidos no primeiro mês do plano.</p></div>
           <div class="term"><span class="t-k">Ciclo mínimo</span><p>3 meses para leitura honesta; renovação mensal depois.</p></div>
           <div class="term"><span class="t-k">Itens separados</span><p>Verba de mídia, licenças e produção com preço de mercado.</p></div>
         </div>
 
         <div class="anchor-strip">
-          <p><strong>Estrutura</strong> = R$ 233/dia</p>
-          <p><strong>Ecossistema</strong> = R$ 400/dia</p>
-          <p><strong>Diagnóstico</strong> = R$ 12.000, crédito integral</p>
+          <p><strong>Estrutura</strong> = R$ 150/dia</p>
+          <p><strong>Ecossistema</strong> = R$ 250/dia</p>
+          <p><strong>Diagnóstico</strong> = R$ 3.500, crédito integral</p>
         </div>
 
         <div class="rev rv">
@@ -3663,26 +4481,26 @@
           <div class="rev-grid">
             <div class="rev-item">
               <span>01 · Entrada</span>
-              <strong>R$ 12.000</strong>
+              <strong>R$ 3.500</strong>
               <p>Diagnóstico único, abatido no plano seguinte.</p>
             </div>
             <div class="rev-item">
-              <span>02 · Setup</span>
-              <strong>R$ 25–40k</strong>
-              <p>Implantação, integrações e primeiros ciclos.</p>
+              <span>02 · Implantação</span>
+              <strong>Inclusa</strong>
+              <p>Integrações e primeiros ciclos dentro do plano.</p>
             </div>
             <div class="rev-item">
               <span>03 · Recorrência</span>
-              <strong>R$ 7–12k/mês</strong>
+              <strong>R$ 4,5–7,5k/mês</strong>
               <p>Operação, leitura e otimização contínua.</p>
             </div>
             <div class="rev-item">
               <span>04 · Expansão</span>
-              <strong>+ R$ 16,5k/mês</strong>
+              <strong>Sob medida</strong>
               <p>Módulos de canal somados ao plano.</p>
             </div>
           </div>
-          <p class="rev-foot">Conta ilustrativa · cliente Ecossistema no primeiro ano: R$ 40.000 de setup + 12 × R$ 12.000 = <b>R$ 184.000</b>. Com o conjunto completo de módulos, a recorrência chega a <b>R$ 28.500/mês</b>. Conversão e retenção dependem do pipeline de cada ciclo.</p>
+          <p class="rev-foot">Conta ilustrativa · cliente Ecossistema no primeiro ano: R$ 3.500 de diagnóstico viram crédito e 12 × R$ 7.500 = <b>R$ 90.000</b>. Cada módulo de canal é definido no diagnóstico. Conversão e retenção dependem do pipeline de cada ciclo.</p>
         </div>
       </div>
     </section>
@@ -3729,7 +4547,7 @@
             <div class="step-no">01</div>
             <h3>Diagnóstico</h3>
             <span class="when">entrada</span>
-            <p>Duas semanas para revelar causa, core e cintura. Os R$ 12.000 viram crédito no plano seguinte.</p>
+            <p>Duas semanas para revelar causa, core e cintura. Os R$ 3.500 viram crédito no plano seguinte.</p>
           </article>
           <article class="step rv" style="--i:1">
             <div class="step-no">02</div>
@@ -3771,6 +4589,47 @@
             <p>Relações que geram indicação, parceria e aprendizado recorrente.</p>
           </div>
         </div>
+
+        <div class="moat-head">
+          <p class="kicker">O diferencial do fundador</p>
+          <p class="rev-note">Seis camadas · uma capacidade</p>
+        </div>
+        <h3 class="h3" style="margin-top: 14px; max-width: 44ch;">Seis camadas que a concorrência copia pela metade.</h3>
+        <div class="moat fdiff">
+          <div class="moat-item rv">
+            <span class="m-k">01</span>
+            <h4>História</h4>
+            <p>As experiências que formaram a visão: tecnologia, vendas, startups e agências.</p>
+          </div>
+          <div class="moat-item rv" style="--i:1">
+            <span class="m-k">02</span>
+            <h4>Repertório</h4>
+            <p>Artes, filosofia, neurociência e algoritmos combinados de um jeito próprio.</p>
+          </div>
+          <div class="moat-item rv" style="--i:2">
+            <span class="m-k">03</span>
+            <h4>Forma de pensar</h4>
+            <p>Como problemas são lidos, perguntas são feitas e oportunidades aparecem.</p>
+          </div>
+          <div class="moat-item rv">
+            <span class="m-k">04</span>
+            <h4>Relações</h4>
+            <p>Confiança, reputação, parceiros, clientes e comunidade construídos ao longo do tempo.</p>
+          </div>
+          <div class="moat-item rv" style="--i:1">
+            <span class="m-k">05</span>
+            <h4>Cultura</h4>
+            <p>A visão vira comportamento coletivo, critério e ritual.</p>
+          </div>
+          <div class="moat-item rv" style="--i:2">
+            <span class="m-k">06</span>
+            <h4>Adaptação</h4>
+            <p>A capacidade de perceber que amanhã pede outra resposta.</p>
+          </div>
+        </div>
+        <blockquote class="fdiff-quote">O diferencial mora menos no que foi construído e mais na capacidade de continuar construindo.</blockquote>
+        <p class="fdiff-sign">Evelyn · fundadora da EKKO</p>
+        <p class="thesis-note">Ideia, dinheiro, equipe e recursos iguais produzem resultados diferentes. A diferença está em quem conecta, reorganiza e adapta.</p>
       </div>
     </section>
 
@@ -3801,6 +4660,7 @@
               <li>Playbooks, agentes e relatórios em versão 1</li>
               <li>Primeiros casos com margem lida por canal</li>
               <li>Comunidade e parcerias em formação</li>
+              <li>Primeira célula com método versionado</li>
             </ul>
           </div>
           <div class="tl rv" style="--i:1">
@@ -3811,6 +4671,7 @@
               <li>Módulos de canal empacotados e precificados</li>
               <li>Pipeline com diagnóstico, parceria e indicação</li>
               <li>Dados reconciliados em um painel único</li>
+              <li>Meta de R$ 5M/ano na conta de recorrência</li>
             </ul>
           </div>
           <div class="tl rv" style="--i:2">
@@ -3821,7 +4682,36 @@
               <li>Ecossistema de parceiros e comunidades</li>
               <li>Receita recorrente com expansão por canal</li>
               <li>Formação e certificação de operadores</li>
+              <li>Franquia de células replicáveis</li>
             </ul>
+          </div>
+        </div>
+
+        <div class="moat-head">
+          <p class="kicker">Célula replicável</p>
+          <p class="rev-note">Franquia por método · time enxuto</p>
+        </div>
+        <h3 class="h3" style="margin-top: 14px; max-width: 44ch;">Uma célula, um método, uma franquia.</h3>
+        <div class="moat">
+          <div class="moat-item rv">
+            <span class="m-k">01</span>
+            <h4>Célula enxuta</h4>
+            <p>Estrategista, operador e agentes. A célula cresce por cliente e por canal, com o mesmo padrão.</p>
+          </div>
+          <div class="moat-item rv" style="--i:1">
+            <span class="m-k">02</span>
+            <h4>Método versionado</h4>
+            <p>Playbooks, skills e soul em arquivo. Cada aprendizado entra na versão seguinte.</p>
+          </div>
+          <div class="moat-item rv" style="--i:2">
+            <span class="m-k">03</span>
+            <h4>Entrega direta</h4>
+            <p>O cliente recebe o trabalho pronto para aprovar e acompanhar, desde a primeira semana.</p>
+          </div>
+          <div class="moat-item rv" style="--i:3">
+            <span class="m-k">04</span>
+            <h4>Loop de otimização</h4>
+            <p>Relatório, decisão e próximo ciclo. A operação se retroalimenta e a franquia replica o loop.</p>
           </div>
         </div>
 
@@ -4281,16 +5171,16 @@
         spend: $("#spend"), cpl: $("#cpl"), conv: $("#conv"),
         ticket: $("#ticket"), margin: $("#margin")
       };
-      let fee = 12000;
+      let fee = 7500;
 
       const fmt0 = new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL", maximumFractionDigits: 0 });
       const num0 = new Intl.NumberFormat("pt-BR", { maximumFractionDigits: 0 });
       const num1 = new Intl.NumberFormat("pt-BR", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 
       const PRESETS = {
-        conservador: { spend: 15000, cpl: 90, conv: 6, ticket: 5000, margin: 50, fee: 7000 },
-        base: { spend: 30000, cpl: 70, conv: 10, ticket: 6000, margin: 55, fee: 12000 },
-        agressivo: { spend: 80000, cpl: 60, conv: 12, ticket: 8000, margin: 60, fee: 12000 }
+        conservador: { spend: 15000, cpl: 90, conv: 6, ticket: 5000, margin: 50, fee: 4500 },
+        base: { spend: 30000, cpl: 70, conv: 10, ticket: 6000, margin: 55, fee: 7500 },
+        agressivo: { spend: 80000, cpl: 60, conv: 12, ticket: 8000, margin: 60, fee: 7500 }
       };
 
       const setWidth = (el, value) => { if (el) el.style.width = value + "%"; };

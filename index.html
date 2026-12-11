@@ -17,28 +17,28 @@
   <style>
     /* ============================================================
        EKKO TECH — sistema visual
-       papel · grafite · bronze · verde profundo
+       papel quente · terracota · oliva · tinta
        ============================================================ */
 
     :root {
-      --paper: #F2EFE7;
-      --paper-2: #E8E4D7;
-      --paper-3: #DCD6C6;
-      --ink: #111513;
-      --ink-soft: #2A302C;
-      --muted: #5D635C;
-      --faint: #8B9088;
-      --line: rgba(17, 21, 19, .16);
-      --line-soft: rgba(17, 21, 19, .085);
-      --line-strong: rgba(17, 21, 19, .34);
-      --bronze: #A87A4A;
-      --bronze-deep: #7A5227;
-      --bronze-bright: #C99B62;
-      --forest: #1D3A2C;
-      --forest-soft: #2C5140;
-      --clay: #8B4F3B;
-      --dark: #0D1210;
-      --dark-2: #131A16;
+      --paper: #F7F2E8;
+      --paper-2: #EFE7D8;
+      --paper-3: #E3D8C6;
+      --ink: #1A1A17;
+      --ink-soft: #34322D;
+      --muted: #655F57;
+      --faint: #8E877D;
+      --line: rgba(26, 26, 23, .14);
+      --line-soft: rgba(26, 26, 23, .08);
+      --line-strong: rgba(26, 26, 23, .32);
+      --bronze: #B56A4A;
+      --bronze-deep: #8C4A30;
+      --bronze-bright: #D08A63;
+      --forest: #2A3A30;
+      --forest-soft: #3B5243;
+      --clay: #A45A43;
+      --dark: #161412;
+      --dark-2: #1E1A17;
       --display: "Archivo", "Helvetica Neue", Helvetica, Arial, sans-serif;
       --serif: "Instrument Serif", "Iowan Old Style", Georgia, serif;
       --sans: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
@@ -172,7 +172,7 @@
     .btn-solid:hover { background: var(--bronze); border-color: var(--bronze); color: #111; }
     .btn-sm { padding: 11px 15px; font-size: 9.5px; gap: 10px; }
 
-    .band-dark .btn { border-color: rgba(242, 239, 231, .38); color: var(--paper); }
+    .band-dark .btn { border-color: rgba(247, 242, 232, .38); color: var(--paper); }
     .band-dark .btn:hover { background: var(--paper); color: var(--ink); border-color: var(--paper); }
     .band-dark .btn-solid { background: var(--paper); color: var(--ink); border-color: var(--paper); }
     .band-dark .btn-solid:hover { background: var(--bronze-bright); border-color: var(--bronze-bright); color: #111; }
@@ -187,7 +187,7 @@
       transition: background .35s ease, border-color .35s ease;
     }
     .top.is-scrolled {
-      background: rgba(242, 239, 231, .92);
+      background: rgba(247, 242, 232, .92);
       background: color-mix(in srgb, var(--paper) 91%, transparent);
       backdrop-filter: blur(14px) saturate(120%);
       -webkit-backdrop-filter: blur(14px) saturate(120%);
@@ -296,7 +296,7 @@
       align-items: baseline;
       gap: 16px;
       padding: 16px 0;
-      border-bottom: 1px solid rgba(242, 239, 231, .14);
+      border-bottom: 1px solid rgba(247, 242, 232, .14);
       color: var(--paper);
       text-decoration: none;
       font-family: var(--display);
@@ -529,19 +529,19 @@
       --ink-soft: #D9D6CB;
       --muted: #A2A69D;
       --faint: #767C74;
-      --line: rgba(242, 239, 231, .16);
-      --line-soft: rgba(242, 239, 231, .08);
-      --line-strong: rgba(242, 239, 231, .36);
+      --line: rgba(247, 242, 232, .16);
+      --line-soft: rgba(247, 242, 232, .08);
+      --line-strong: rgba(247, 242, 232, .36);
       --bronze-deep: #C99B62;
     }
     .band-forest {
-      background: #14251F;
+      background: #2A3A30;
       color: var(--paper);
       --ink: var(--paper);
       --ink-soft: #D9D6CB;
       --muted: #9FA79D;
-      --line: rgba(242, 239, 231, .15);
-      --line-strong: rgba(242, 239, 231, .34);
+      --line: rgba(247, 242, 232, .15);
+      --line-strong: rgba(247, 242, 232, .34);
     }
 
     .sec-head {
@@ -1044,7 +1044,7 @@
     .icp-why {
       margin-top: 14px;
       padding-top: 12px;
-      border-top: 1px solid rgba(17, 21, 19, .18);
+      border-top: 1px solid rgba(26, 26, 23, .18);
       font-family: var(--mono);
       font-size: 8px;
       letter-spacing: .1em;
@@ -1455,7 +1455,7 @@
       justify-content: space-between;
       gap: 14px;
       padding: 11px 15px;
-      border-bottom: 1px solid rgba(242, 239, 231, .14);
+      border-bottom: 1px solid rgba(247, 242, 232, .14);
       font-size: 8.5px;
       letter-spacing: .16em;
       text-transform: uppercase;
@@ -1489,12 +1489,12 @@
       gap: 10px;
       align-items: baseline;
       padding: 8px 15px;
-      border-bottom: 1px solid rgba(242, 239, 231, .055);
+      border-bottom: 1px solid rgba(247, 242, 232, .055);
       font-size: 10px;
       line-height: 1.5;
       animation: feedIn .4s cubic-bezier(.2, .7, .2, 1) both;
     }
-    .feed-item:first-child { border-top: 1px solid rgba(242, 239, 231, .055); }
+    .feed-item:first-child { border-top: 1px solid rgba(247, 242, 232, .055); }
     @keyframes feedIn {
       from { opacity: 0; transform: translateY(8px); }
       to { opacity: 1; transform: none; }
@@ -1514,7 +1514,7 @@
       justify-content: space-between;
       gap: 14px;
       padding: 10px 15px;
-      border-top: 1px solid rgba(242, 239, 231, .14);
+      border-top: 1px solid rgba(247, 242, 232, .14);
       font-size: 8px;
       letter-spacing: .12em;
       text-transform: uppercase;
@@ -1601,7 +1601,7 @@
     .loop {
       margin-top: clamp(38px, 5vw, 62px);
       border: 1px solid var(--line-strong);
-      background: rgba(242, 239, 231, .015);
+      background: rgba(247, 242, 232, .015);
     }
     .loop-steps {
       display: grid;
@@ -1790,7 +1790,7 @@
       color: #9CA198;
     }
     .map-core.on { background: var(--bronze); border-color: var(--bronze); color: #111; }
-    .map-core.on .c-k, .map-core.on .c-s { color: rgba(17, 21, 19, .72); }
+    .map-core.on .c-k, .map-core.on .c-s { color: rgba(26, 26, 23, .72); }
 
     .map-detail {
       border-top: 1px solid var(--ink);
@@ -2698,8 +2698,8 @@
       --ink: var(--paper);
       --ink-soft: #D9D6CB;
       --muted: #A2A69D;
-      --line: rgba(242, 239, 231, .16);
-      --line-soft: rgba(242, 239, 231, .075);
+      --line: rgba(247, 242, 232, .16);
+      --line-soft: rgba(247, 242, 232, .075);
       --bronze-deep: #C99B62;
     }
     .plan--rec .plan-badge { background: var(--bronze); color: #111; border-color: var(--bronze); }
@@ -2780,7 +2780,7 @@
       overflow: hidden;
     }
     .cta .shell { position: relative; z-index: 1; }
-    .cta .btn { border-color: rgba(242, 239, 231, .38); color: var(--paper); }
+    .cta .btn { border-color: rgba(247, 242, 232, .38); color: var(--paper); }
     .cta .btn:hover { background: var(--paper); border-color: var(--paper); color: var(--ink); }
     .cta .btn-solid { background: var(--paper); border-color: var(--paper); color: var(--ink); }
     .cta .btn-solid:hover { background: var(--bronze-bright); border-color: var(--bronze-bright); color: #111; }
@@ -2809,7 +2809,7 @@
       gap: 10px 24px;
       margin-top: 34px;
       padding-top: 18px;
-      border-top: 1px solid rgba(242, 239, 231, .16);
+      border-top: 1px solid rgba(247, 242, 232, .16);
       font-family: var(--mono);
       font-size: 9px;
       letter-spacing: .1em;
@@ -3118,9 +3118,9 @@
     .top.menu-open .brand,
     .top.menu-open .brand-type b { color: var(--paper); }
     .top.menu-open .brand-type span { color: #A2A69D; }
-    .top.menu-open .menu-btn { border-color: rgba(242, 239, 231, .4); }
+    .top.menu-open .menu-btn { border-color: rgba(247, 242, 232, .4); }
     .top.menu-open .menu-btn span { background: var(--paper); }
-    .top.menu-open .top-actions > .btn { color: var(--paper); border-color: rgba(242, 239, 231, .4); }
+    .top.menu-open .top-actions > .btn { color: var(--paper); border-color: rgba(247, 242, 232, .4); }
     .top.menu-open .top-actions > .btn:hover { background: var(--paper); color: var(--ink); }
 
     @media (max-height: 900px) {
@@ -3150,7 +3150,7 @@
     <div class="top-inner">
       <a class="brand" href="#top" aria-label="EKKO Tech — início">
         <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 32 32"><path d="M8 7h16v4H12v3h10v4H12v3h12v4H8z" fill="#0D1210"/></svg>
+          <svg viewBox="0 0 32 32"><path d="M8 7h16v4H12v3h10v4H12v3h12v4H8z" fill="#1A1A17"/></svg>
         </span>
         <span class="brand-type">
           <b>EKKO</b>
@@ -3244,12 +3244,12 @@
           <span class="ln" style="--i:0">Receita previsível.</span>
           <span class="ln" style="--i:1">Leads <em>qualificados</em>.</span>
           <span class="ln" style="--i:2">Sua marca conectada</span>
-          <span class="ln" style="--i:3">no <em>centro</em>.</span>
+          <span class="ln" style="--i:3">à <em>essência</em>, no <em>centro</em>.</span>
         </h1>
 
         <div class="hero-foot">
           <div>
-            <p class="hero-lead">Seu cliente chega com intenção, é recebido com contexto e encontra uma marca com humanidade, energia e direção. A EKKO conecta diagnóstico, canais e atendimento em uma operação mensal — feita para negócios de alto ticket que já entregam resultado.</p>
+            <p class="hero-lead">Seu cliente chega com intenção, é recebido com contexto e encontra uma marca com humanidade, energia e direção. A EKKO conecta o que sua marca é de verdade — essência, promessa e jeito de atender — aos canais, à conversa e à operação. Para negócios de alto ticket que já entregam resultado.</p>
             <div class="hero-ctas">
               <a class="btn btn-solid" data-link="whatsapp" href="#comece">Aplicar ao diagnóstico <span class="ar" aria-hidden="true">→</span></a>
               <a class="btn" href="#escala">Ver a conta da recorrência <span class="ar" aria-hidden="true">↘</span></a>
@@ -3418,7 +3418,8 @@
         <div class="split split--wide">
           <div class="rv">
             <h2 class="h2">A empresa já tem <em>identidade</em>. O trabalho é dar forma a ela.</h2>
-            <p class="lead mt-24">Identidade vira processo. Processo vira experiência. Experiência vira receita. Esse é o fio que conecta tudo o que a EKKO faz.</p>
+            <p class="lead mt-24">Essência é algo real: o jeito que você atende, o que promete, o que entrega e o que o cliente sente quando fala com a sua marca. A EKKO transforma isso em processo, experiência e receita.</p>
+            <p class="lead mt-24">Quando a essência fica clara, a comunicação para de improvisar. O canal certo atrai a pessoa certa, a conversa faz sentido e a venda vira consequência natural.</p>
             <blockquote class="quote">Identidade é o que permanece quando a campanha muda.<cite>Princípio EKKO · 01</cite></blockquote>
           </div>
 
@@ -4316,6 +4317,26 @@
             <div><span>02</span><strong>Payback no primeiro ciclo.</strong></div>
             <div><span>03</span><strong>LTV/CAC de 3 ou mais.</strong></div>
             <div><span>04</span><strong>Canal acima da régua entra em revisão na semana.</strong></div>
+          </div>
+        </div>
+
+        <div class="predict rv">
+          <div class="predict-head">
+            <p class="kicker">Integração dos canais de aquisição</p>
+            <p class="rev-note">Uma mensagem · um caminho · um dado</p>
+          </div>
+          <h3 class="h3 mt-24" style="max-width: 46ch;">Canal integrado deixa de ser esforço solto e vira sistema.</h3>
+          <div class="predict-eq">
+            <div><span>Mensagem</span><b>A mesma essência</b><small>promessa, prova e oferta alinhadas em cada canal</small></div>
+            <i>+</i>
+            <div><span>Caminho</span><b>Do clique à conversa</b><small>anúncio, página, WhatsApp e CRM no mesmo fluxo</small></div>
+            <i>+</i>
+            <div><span>Dados</span><b>Leitura por origem</b><small>cada lead com canal, custo e próxima ação</small></div>
+            <i>=</i>
+            <div class="eq-total"><span>Resultado</span><b>Decisão clara</b><small>saber onde investir, o que ajustar e o que escalar</small></div>
+          </div>
+          <div class="predict-note">
+            <p><strong>Na prática:</strong> Google captura intenção, Meta cria demanda, LinkedIn abre portas B2B, conteúdo sustenta autoridade e indicação amplia confiança. Tudo converge para a mesma conversa, o mesmo CRM e o mesmo relatório.</p>
           </div>
         </div>
 

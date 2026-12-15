@@ -1695,10 +1695,23 @@
     .roles { border-top: 1px solid var(--line); margin-top: 30px; }
     .role {
       display: grid;
-      grid-template-columns: 76px minmax(0, 1fr);
+      grid-template-columns: 76px minmax(0, 1fr) auto;
       gap: 16px;
+      align-items: start;
       padding: 16px 0;
       border-bottom: 1px solid var(--line);
+    }
+    .role-agent {
+      font-family: var(--mono);
+      font-size: 9px;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--bronze-bright);
+      padding-top: 4px;
+      white-space: nowrap;
+    }
+    .role-agent.human {
+      color: var(--faint);
     }
     .role-k {
       font-family: var(--mono);
@@ -3491,6 +3504,7 @@
       .kpi:last-child { border-bottom: 0; }
       .integrations { grid-template-columns: minmax(0, 1fr); }
       .guardrails.quad { grid-template-columns: minmax(0, 1fr); }
+      .role { grid-template-columns: 48px minmax(0, 1fr) auto; gap: 10px; }
       .moat, .rev-grid, .risks { grid-template-columns: minmax(0, 1fr); }
       .moat.fdiff { grid-template-columns: minmax(0, 1fr); }
       .predict-grid { grid-template-columns: minmax(0, 1fr); }
@@ -3998,6 +4012,7 @@
               <h4>Analítico <span>leitura e crítica</span></h4>
               <p>Lê eventos, CRM, financeiro e o mercado. Testa a hipótese, encontra a alavanca e propõe o próximo experimento.</p>
             </div>
+            <span class="role-agent">Grok</span>
           </div>
           <div class="role">
             <span class="role-k">02</span>
@@ -4005,6 +4020,7 @@
               <h4>Executor <span>conversa e comunidade</span></h4>
               <p>Atende, qualifica, agenda, acompanha e registra. A comunidade recebe conteúdo e resposta com a mesma voz.</p>
             </div>
+            <span class="role-agent">Hermes</span>
           </div>
           <div class="role">
             <span class="role-k">03</span>
@@ -4012,6 +4028,7 @@
               <h4>Decisor <span>política e relação</span></h4>
               <p>Define política, aprova o sensível e assume a relação. O agente amplia a capacidade; a responsabilidade segue com o time.</p>
             </div>
+            <span class="role-agent human">Humano</span>
           </div>
         </div>
 

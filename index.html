@@ -2669,6 +2669,58 @@
       color: var(--faint);
     }
 
+    /* ---------- humano + IA ---------- */
+
+    .human-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1px;
+      margin-top: 28px;
+      background: rgba(247,242,232,.2);
+      border: 1px solid rgba(247,242,232,.2);
+    }
+    .human-card {
+      background: rgba(42,58,48,.72);
+      padding: 22px 22px 24px;
+      min-width: 0;
+    }
+    .band-forest .human-card { background: #2A3A30; }
+    .human-card .hk {
+      font-family: var(--mono);
+      font-size: 8.5px;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: #C99B62;
+      display: block;
+    }
+    .human-card h3 {
+      margin-top: 10px;
+      font-family: var(--display);
+      font-size: 22px;
+      font-weight: 600;
+      letter-spacing: -.03em;
+      line-height: 1.08;
+      color: #F7F2E8;
+    }
+    .human-card p {
+      margin-top: 10px;
+      font-size: 13px;
+      line-height: 1.6;
+      color: #C9D0C6;
+      max-width: 34ch;
+    }
+    .human-card .h-result {
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(247,242,232,.18);
+      font-family: var(--mono);
+      font-size: 8px;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: #D8B184;
+      line-height: 1.7;
+    }
+
     /* ---------- investimento ---------- */
 
     .plans {
@@ -2967,6 +3019,7 @@
       .foot-brand { grid-column: 1 / -1; }
       .report-cols { grid-template-columns: minmax(0, 1fr); }
       .report-col + .report-col { border-left: 0; padding-left: 0; border-top: 1px solid var(--line); }
+      .human-grid { grid-template-columns: minmax(0, 1fr); }
       .integrations { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .moat, .rev-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .jornada-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -4740,14 +4793,14 @@
           <span class="sec-no">09</span>
           <span>Ciência</span>
           <span class="sec-line"></span>
-          <span class="sec-meta">Decisão em conexão</span>
+          <span class="sec-meta">Habilidade humana</span>
         </div>
 
         <div class="split split--wide">
           <div class="rv">
-            <h2 class="h2">Decisão acontece em <em>conexão</em>.</h2>
-            <p class="lead mt-24">A neurociência que aplicamos é a das relações: atenção, memória, confiança e pertencimento. Com consentimento, verdade e escolha real.</p>
-            <blockquote class="sci-quote">Cada escolha da experiência tem uma razão que você consegue explicar ao seu cliente.<cite>Teste do sol · princípio EKKO</cite></blockquote>
+            <h2 class="h2">A IA cuida do fluxo.<br>O humano cuida da <em>conexão</em>.</h2>
+            <p class="lead mt-24">A tecnologia assume o repetitivo para devolver tempo ao que diferencia: escuta, leitura de contexto, critério e presença. Habilidades humanas viram vantagem de negócio quando o sistema cria espaço para elas.</p>
+            <blockquote class="sci-quote">A IA amplia a capacidade humana. A conexão transforma essa capacidade em valor percebido.<cite>Princípio EKKO</cite></blockquote>
           </div>
 
           <div class="sci-list rv" style="--i:1">
@@ -4767,7 +4820,28 @@
               <span class="s-no">04</span>
               <div><h4>Pertencimento</h4><p>Comunidade, ritual e reconhecimento. A relação continua depois da venda.</p></div>
             </div>
-            <p class="small mt-24" style="color: var(--muted);">A leitura é comportamental, com consentimento e privacidade. Persuasão, aqui, é clareza com responsabilidade.</p>
+            <p class="small mt-24" style="color: #A9B5A5;">A leitura é comportamental, com consentimento e privacidade. Persuasão, aqui, é clareza com responsabilidade.</p>
+          </div>
+        </div>
+
+        <div class="human-grid rv" style="--i:2">
+          <div class="human-card">
+            <span class="hk">01 · O que a IA assume</span>
+            <h3>Velocidade com contexto</h3>
+            <p>Resposta, triagem, registro, follow-up e leitura de dados. O fluxo segue com ritmo e memória.</p>
+            <div class="h-result">Resultado: tempo e consistência</div>
+          </div>
+          <div class="human-card">
+            <span class="hk">02 · O que fica humano</span>
+            <h3>Julgamento e relação</h3>
+            <p>Escuta, sensibilidade, negociação e decisão. A pessoa entra onde a confiança precisa de presença.</p>
+            <div class="h-result">Resultado: conexão e critério</div>
+          </div>
+          <div class="human-card">
+            <span class="hk">03 · O que o cliente recebe</span>
+            <h3>Valor que se percebe</h3>
+            <p>Atendimento mais rápido, conversa mais relevante e proposta com clareza. A experiência vira diferencial de marca e de margem.</p>
+            <div class="h-result">Resultado: diferenciação e receita</div>
           </div>
         </div>
       </div>

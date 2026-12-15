@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#F4F5F2">
-  <title>EKKO Tech · operação comercial entregue para negócios de alto ticket</title>
-  <meta name="description" content="A EKKO opera a estrutura comercial de negócios de alto ticket: posicionamento, canais, atendimento e dados com IA nos bastidores. Você acompanha e decide.">
-  <meta property="og:title" content="EKKO Tech · operação comercial entregue para negócios de alto ticket">
-  <meta property="og:description" content="A EKKO entrega a operação rodando: posicionamento, canais, atendimento e dados com IA nos bastidores. A direção e a decisão ficam com você.">
+  <title>EKKO Tech · essência, canais e comunidades em movimento</title>
+  <meta name="description" content="A EKKO coloca a essência do seu negócio em fluxo: posicionamento, canais, comunidade, atendimento e dados. Operação comercial entregue para negócios de alto ticket.">
+  <meta property="og:title" content="EKKO Tech · essência, canais e comunidades em movimento">
+  <meta property="og:description" content="A EKKO entrega a operação em fluxo: essência, canais, comunidade, atendimento e dados. A direção e a decisão ficam com você.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%232A3A30'/%3E%3Cpath d='M8 7h16v4H12v3h10v4H12v3h12v4H8z' fill='%23B56A4A'/%3E%3C/svg%3E">
@@ -699,6 +699,8 @@
     }
     .flow4-item {
       position: relative;
+      display: flex;
+      flex-direction: column;
       padding: 22px 26px 0 0;
       border-right: 1px solid var(--line);
       min-width: 0;
@@ -719,6 +721,7 @@
     }
     .flow4-item p {
       margin-top: 7px;
+      margin-bottom: 14px;
       font-size: 12.5px;
       line-height: 1.55;
       color: var(--muted);
@@ -735,6 +738,264 @@
     }
     .flow4-item:last-child::after { content: ""; }
     .flow3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .flow4-item .f-m {
+      display: block;
+      margin-top: auto;
+      padding-top: 9px;
+      border-top: 1px solid var(--line);
+      font-family: var(--mono);
+      font-size: 8px;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--bronze-deep);
+    }
+
+    /* ---------- conexão com a essência ---------- */
+
+    .ess-flow {
+      margin-top: clamp(38px, 5vw, 58px);
+      padding-top: 22px;
+      border-top: 1px solid var(--ink);
+    }
+    .ess-flow-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 18px 32px;
+      flex-wrap: wrap;
+    }
+    .ess-flow-head .kicker { margin: 0; }
+    .ess-flow-note {
+      font-size: 12.5px;
+      line-height: 1.55;
+      color: var(--muted);
+      max-width: 56ch;
+    }
+    .ess-track {
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      margin-top: 30px;
+    }
+    .ess-track::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 4px;
+      height: 1px;
+      background: linear-gradient(90deg, var(--bronze) 0%, var(--line-strong) 62%, rgba(26, 26, 23, .06) 100%);
+    }
+    .ess-track::after {
+      content: "";
+      position: absolute;
+      top: 2px;
+      left: 0;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--bronze);
+      animation: ess-flow 12s linear infinite;
+    }
+    @keyframes ess-flow {
+      0% { left: 0%; opacity: 0; }
+      10% { opacity: 1; }
+      90% { opacity: 1; }
+      100% { left: 100%; opacity: 0; }
+    }
+    .ess-node {
+      position: relative;
+      padding: 26px 22px 0 0;
+      min-width: 0;
+    }
+    .ess-node::before {
+      content: "";
+      position: absolute;
+      top: 1px;
+      left: 0;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--paper);
+      border: 1px solid var(--bronze-deep);
+      box-shadow: 0 0 0 4px var(--paper);
+    }
+    .ess-node:first-child::before { background: var(--bronze-deep); }
+    .ess-node .e-no {
+      font-family: var(--mono);
+      font-size: 8px;
+      letter-spacing: .14em;
+      color: var(--bronze-deep);
+    }
+    .ess-node h4 {
+      margin-top: 8px;
+      font-family: var(--display);
+      font-size: 15px;
+      font-weight: 600;
+      letter-spacing: -.015em;
+      line-height: 1.15;
+    }
+    .ess-node p {
+      margin-top: 6px;
+      font-size: 11.5px;
+      line-height: 1.5;
+      color: var(--muted);
+      max-width: 24ch;
+    }
+
+    /* ---------- comunidade dentro de canais ---------- */
+
+    .comm { margin-top: clamp(38px, 5vw, 58px); }
+    .comm-head {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+      gap: 20px 44px;
+      align-items: end;
+      padding-top: 22px;
+      border-top: 1px solid var(--line-strong);
+    }
+    .comm-head .kicker { margin: 0; }
+    .comm-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+      margin-top: 24px;
+    }
+    .comm-card {
+      background: var(--paper);
+      padding: 20px 18px 22px;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+    }
+    .comm-card .c-k {
+      font-family: var(--mono);
+      font-size: 8px;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--bronze-deep);
+    }
+    .comm-card h4 {
+      margin-top: 9px;
+      font-family: var(--display);
+      font-size: 16px;
+      font-weight: 600;
+      letter-spacing: -.015em;
+      line-height: 1.15;
+    }
+    .comm-card p {
+      margin-top: 7px;
+      font-size: 11.5px;
+      line-height: 1.55;
+      color: var(--muted);
+    }
+    .comm-card .c-m {
+      margin-top: auto;
+      padding-top: 14px;
+      border-top: 1px solid var(--line);
+      font-family: var(--mono);
+      font-size: 8px;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--faint);
+    }
+    .comm .quote { margin-top: 26px; }
+
+    /* ---------- critério de humanização ---------- */
+
+    .human {
+      margin-top: clamp(38px, 5vw, 58px);
+      padding-top: 24px;
+      border-top: 1px solid var(--line-strong);
+    }
+    .human-head {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+      gap: 18px 44px;
+      align-items: end;
+    }
+    .human-head .kicker { margin: 0; }
+    .human-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      margin-top: 26px;
+      border-top: 1px solid var(--line);
+    }
+    .human-item {
+      padding: 16px 20px 0 0;
+      border-right: 1px solid var(--line);
+      min-width: 0;
+    }
+    .human-item:last-child { border-right: 0; padding-right: 0; }
+    .human-item .x-k {
+      font-family: var(--mono);
+      font-size: 8px;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+      color: var(--bronze-deep);
+    }
+    .human-item h4 {
+      margin-top: 9px;
+      font-family: var(--display);
+      font-size: 14.5px;
+      font-weight: 600;
+      letter-spacing: -.015em;
+      line-height: 1.15;
+      color: var(--paper);
+    }
+    .human-item p {
+      margin-top: 6px;
+      font-size: 11.5px;
+      line-height: 1.55;
+      color: var(--muted);
+    }
+
+    /* ---------- experiência sob medida ---------- */
+
+    .cust { margin-top: clamp(40px, 5vw, 64px); }
+    .cust-head {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+      gap: 18px 44px;
+      align-items: end;
+    }
+    .cust-head .kicker { margin: 0; }
+    .cust-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      border-top: 1px solid var(--line-strong);
+      margin-top: 26px;
+    }
+    .cust-item {
+      padding: 18px 24px 4px 0;
+      border-right: 1px solid var(--line);
+      min-width: 0;
+    }
+    .cust-item:last-child { border-right: 0; padding-right: 0; }
+    .cust-item .x-k {
+      font-family: var(--mono);
+      font-size: 8px;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--bronze-deep);
+    }
+    .cust-item h4 {
+      margin-top: 9px;
+      font-family: var(--display);
+      font-size: 15px;
+      font-weight: 600;
+      letter-spacing: -.015em;
+      line-height: 1.15;
+      color: var(--paper);
+    }
+    .cust-item p {
+      margin-top: 6px;
+      font-size: 11.5px;
+      line-height: 1.55;
+      color: var(--muted);
+    }
 
     /* ---------- jornada do cliente ---------- */
 
@@ -2758,6 +3019,24 @@
     .price { display: flex; align-items: baseline; gap: 6px; margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--line); }
     .price strong { font-family: var(--display); font-size: clamp(27px, 3.2vw, 38px); font-weight: 600; letter-spacing: -.05em; line-height: 1; }
     .price span { font-family: var(--mono); font-size: 9px; letter-spacing: .06em; color: var(--muted); }
+    .plan-out {
+      margin-top: 18px;
+      margin-bottom: 20px;
+      padding-top: 12px;
+      border-top: 1px solid var(--line);
+      font-size: 11.5px;
+      line-height: 1.5;
+      color: var(--muted);
+    }
+    .plan-out span {
+      display: block;
+      margin-bottom: 4px;
+      font-family: var(--mono);
+      font-size: 8px;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--bronze-deep);
+    }
     .setup { margin-top: 6px; font-family: var(--mono); font-size: 8px; letter-spacing: .08em; text-transform: uppercase; color: var(--faint); line-height: 1.5; }
     .plan ul { margin-top: 18px; border-top: 1px solid var(--line); }
     .plan li {
@@ -2769,7 +3048,7 @@
       color: var(--ink-soft);
     }
     .plan li::before { content: ""; position: absolute; left: 0; top: 14px; width: 4px; height: 4px; background: var(--bronze); }
-    .plan .btn { margin-top: 20px; width: 100%; }
+    .plan .btn { margin-top: auto; width: 100%; }
     .plan--rec {
       background: var(--dark);
       color: var(--paper);
@@ -3003,6 +3282,12 @@
       .nav { gap: 20px; }
     }
 
+    @media (max-width: 1360px) {
+      .nav { gap: 17px; margin-right: 6px; }
+      .nav a { font-size: 9.5px; letter-spacing: .1em; }
+      .nav a .n { font-size: 7.5px; }
+    }
+
     @media (max-width: 1180px) {
       .nav { display: none; }
       .menu-btn { display: inline-flex; }
@@ -3030,6 +3315,22 @@
       .j-step:nth-child(2n) { border-right: 0; padding-right: 0; }
       .j-step:last-child { border-bottom: 0; }
       .j-step:last-child:nth-child(odd) { grid-column: span 2; border-right: 0; padding-right: 0; }
+      .comm-head { grid-template-columns: minmax(0, 1fr); }
+      .human-head { grid-template-columns: minmax(0, 1fr); }
+      .human-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .human-item { padding-bottom: 16px; border-bottom: 1px solid var(--line); }
+      .human-item:nth-child(2n) { border-right: 0; padding-right: 0; }
+      .human-item:nth-child(n+3) { border-bottom: 0; }
+      .cust-head { grid-template-columns: minmax(0, 1fr); }
+      .cust-grid { grid-template-columns: minmax(0, 1fr); }
+      .cust-item { border-right: 0; border-bottom: 1px solid var(--line); padding: 16px 0 16px; }
+      .cust-item:last-child { border-bottom: 0; }
+      .comm-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .ess-track::after { display: none; }
+      .ess-track { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 22px; margin-top: 24px; }
+      .ess-track::before { display: none; }
+      .ess-node { padding: 0 18px 0 18px; }
+      .ess-node::before { top: 3px; left: 0; }
       .moat.fdiff { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .funnel-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .fstep { border-bottom: 1px solid var(--line); padding-bottom: 16px; }
@@ -3096,6 +3397,24 @@
       .ask { border-right: 0; padding: 14px 0; border-bottom: 1px solid var(--line); }
       .ask:last-child { border-bottom: 0; }
       .flow4 { grid-template-columns: minmax(0, 1fr); }
+      .comm-grid { grid-template-columns: minmax(0, 1fr); }
+      .human-grid { grid-template-columns: minmax(0, 1fr); }
+      .human-item { border-right: 0; padding-right: 0; }
+      .human-item:nth-child(n+3) { border-bottom: 1px solid var(--line); }
+      .human-item:last-child { border-bottom: 0; }
+      .ess-track { grid-template-columns: minmax(0, 1fr); }
+      .ess-track::before {
+        display: block;
+        top: 0;
+        bottom: 0;
+        left: 3px;
+        right: auto;
+        width: 1px;
+        height: auto;
+        background: linear-gradient(180deg, var(--bronze) 0%, var(--line-strong) 70%, rgba(26, 26, 23, .06) 100%);
+      }
+      .ess-node { padding: 0 0 20px 24px; }
+      .ess-node:last-child { padding-bottom: 0; }
       .jornada-grid { grid-template-columns: minmax(0, 1fr); }
       .j-step { border-right: 0; padding: 16px 0; }
       .j-step:last-child { border-bottom: 0; }
@@ -3241,6 +3560,7 @@
       <nav class="nav" aria-label="Seções do site">
         <a href="#essencia">Identidade</a>
         <a href="#diagnostico">Diagnóstico</a>
+        <a href="#canais">Canais</a>
         <a href="#operacao">Operação</a>
         <a href="#mapa">Mapa</a>
         <a href="#investimento">Investimento</a>
@@ -3260,10 +3580,11 @@
     <div class="menu-links">
       <a href="#essencia"><span>01</span>Identidade</a>
       <a href="#diagnostico"><span>02</span>Diagnóstico</a>
-      <a href="#operacao"><span>03</span>Operação</a>
-      <a href="#mapa"><span>04</span>Mapa</a>
-      <a href="#investimento"><span>05</span>Investimento</a>
-      <a href="#comece"><span>06</span>Começar</a>
+      <a href="#canais"><span>03</span>Canais</a>
+      <a href="#operacao"><span>04</span>Operação</a>
+      <a href="#mapa"><span>05</span>Mapa</a>
+      <a href="#investimento"><span>06</span>Investimento</a>
+      <a href="#comece"><span>07</span>Começar</a>
     </div>
     <div class="menu-foot">
       <span>EKKO Tech · Brasil · 2026</span>
@@ -3307,20 +3628,20 @@
 
       <div class="shell">
         <div class="hero-top">
-          <p class="kicker">EKKO · Receita previsível para negócios de alto ticket</p>
+          <p class="kicker">EKKO · Receita em fluxo para negócios de alto ticket</p>
           <p class="kicker hero-loc">Brasil · 2026</p>
         </div>
 
         <h1 class="hero-title" id="heroTitle">
-          <span class="ln" style="--i:0">Receita previsível.</span>
+          <span class="ln" style="--i:0">Receita em fluxo.</span>
           <span class="ln" style="--i:1">Leads <em>qualificados</em>.</span>
-          <span class="ln" style="--i:2">Sua operação inteira</span>
-          <span class="ln" style="--i:3">entregue e <em>rodando</em>.</span>
+          <span class="ln" style="--i:2">Sua essência em</span>
+          <span class="ln" style="--i:3">cada <em>canal</em>.</span>
         </h1>
 
         <div class="hero-foot">
           <div>
-            <p class="hero-lead">Sua operação comercial inteira entregue e rodando: posicionamento, canais, atendimento e dados. Você acompanha cada número e mantém a decisão. Feita para negócios de alto ticket que querem crescer com método.</p>
+            <p class="hero-lead">Sua operação comercial inteira entregue e rodando: essência, canais, comunidade, atendimento e dados. O fluxo vai do primeiro contato ao pós-venda, com a experiência desenhada para o seu cliente, e a decisão segue com você. Feita para negócios de alto ticket que querem crescer com método.</p>
             <div class="hero-ctas">
               <a class="btn btn-solid" data-link="whatsapp" href="#comece">Aplicar ao diagnóstico <span class="ar" aria-hidden="true">→</span></a>
               <a class="btn" href="#investimento">Ver planos e preços <span class="ar" aria-hidden="true">↘</span></a>
@@ -3332,22 +3653,22 @@
             <div class="brief-row">
               <span class="b-no">01</span>
               <div>
-                <strong>Diagnóstico do motivo</strong>
+                <strong>Diagnóstico da essência</strong>
                 <p>Duas semanas para entender o que move o resultado e onde está o espaço de crescimento.</p>
               </div>
             </div>
             <div class="brief-row">
               <span class="b-no">02</span>
               <div>
-                <strong>Operação entregue</strong>
+                <strong>Operação em fluxo</strong>
                 <p>A EKKO assume a rotina, opera os agentes e entrega o trabalho pronto para aprovar.</p>
               </div>
             </div>
             <div class="brief-row">
               <span class="b-no">03</span>
               <div>
-                <strong>Leads qualificados</strong>
-                <p>Intenção, poder de compra e aderência ao seu serviço.</p>
+                <strong>Canais e comunidade</strong>
+                <p>Conteúdo, comunidade, parceria e mídia com a mesma voz e a mesma leitura.</p>
               </div>
             </div>
           </div>
@@ -3384,6 +3705,7 @@
           <div class="rv" style="--i:1">
             <p class="lead">Em negócios de alto ticket, o cliente decide com confiança. Cada conversa bem conduzida aumenta a chance de fechar contrato e continuar comprando.</p>
             <p class="lead" style="margin-top: 14px;">Você já tem demanda, entrega e reputação. O próximo ganho é previsibilidade: saber de onde vem o cliente, quanto vale atender, o que gera venda e como repetir esse resultado.</p>
+            <p class="lead" style="margin-top: 14px;">Muitas operações já têm uma comunidade em volta: clientes, indicações, grupos e eventos. A EKKO transforma essa rede em canal.</p>
           </div>
         </div>
 
@@ -3401,10 +3723,10 @@
             <span class="icp-why">Relação que abre a porta</span>
           </article>
           <article class="icp rv" style="--i:2">
-            <span class="icp-k">03 · Recorrência</span>
-            <h3>O cliente volta e indica</h3>
-            <p>A receita se repete e a base cresce por expansão, retenção e indicação.</p>
-            <span class="icp-why">Receita que se repete</span>
+            <span class="icp-k">03 · Comunidade</span>
+            <h3>A rede vira canal</h3>
+            <p>Clientes, indicações e grupos próximos trazem o próximo cliente com a confiança pronta.</p>
+            <span class="icp-why">Rede que abre a porta</span>
           </article>
         </div>
       </div>
@@ -3416,17 +3738,51 @@
           <span class="sec-no">01</span>
           <span>Identidade</span>
           <span class="sec-line"></span>
-          <span class="sec-meta">O que sustenta a operação</span>
+          <span class="sec-meta">A fonte de tudo</span>
         </div>
 
         <div class="split split--wide">
           <div class="rv">
             <h2 class="h2">A mesma promessa do anúncio ao <em>pós-venda</em>.</h2>
-            <p class="lead mt-24">Identidade é operacional: o que a empresa promete, como atende, o que entrega e como decide. A EKKO transforma esse conjunto em processo, experiência e receita.</p>
+            <p class="lead mt-24">Identidade é operacional: o que a empresa promete, como atende, o que entrega e como decide. A EKKO conecta essa essência a cada canal, cada conversa e cada comunidade, com a experiência desenhada para o cliente que você atende.</p>
           </div>
           <div class="rv" style="--i:1">
             <p class="lead">Com a identidade definida, a comunicação ganha precisão. O canal certo atrai a pessoa certa, a conversa ganha contexto e a compra vira consequência do processo.</p>
             <blockquote class="quote">Identidade é o que permanece quando a campanha muda.</blockquote>
+          </div>
+        </div>
+
+        <div class="ess-flow rv">
+          <div class="ess-flow-head">
+            <p class="kicker">Conexão com a essência</p>
+            <p class="ess-flow-note">A essência é a fonte. O fluxo é o caminho que ela percorre até virar experiência, relação e receita.</p>
+          </div>
+          <div class="ess-track" role="list">
+            <div class="ess-node" role="listitem">
+              <span class="e-no">01</span>
+              <h4>Essência</h4>
+              <p>O que você é e o que sustenta a promessa.</p>
+            </div>
+            <div class="ess-node" role="listitem">
+              <span class="e-no">02</span>
+              <h4>Voz</h4>
+              <p>Como isso soa no anúncio, na conversa e na entrega.</p>
+            </div>
+            <div class="ess-node" role="listitem">
+              <span class="e-no">03</span>
+              <h4>Canais</h4>
+              <p>Onde a mensagem encontra a pessoa certa.</p>
+            </div>
+            <div class="ess-node" role="listitem">
+              <span class="e-no">04</span>
+              <h4>Comunidade</h4>
+              <p>Com quem a marca aprende e cresce junto.</p>
+            </div>
+            <div class="ess-node" role="listitem">
+              <span class="e-no">05</span>
+              <h4>Conversa</h4>
+              <p>Como a confiança vira decisão de compra.</p>
+            </div>
           </div>
         </div>
 
@@ -3444,7 +3800,7 @@
           <div class="moat-item rv" style="--i:2">
             <span class="m-k">03</span>
             <h4>Conexão</h4>
-            <p><b>Na operação:</b> seu cliente recebe atendimento com contexto, presença e continuidade.</p>
+            <p><b>Na operação:</b> a essência chega ao cliente em cada canal, cada conversa e cada entrega.</p>
           </div>
           <div class="moat-item rv" style="--i:3">
             <span class="m-k">04</span>
@@ -3456,13 +3812,13 @@
         <div class="thesis rv" style="margin-top: 40px;">
           <div>
             <p class="kicker">Por que a EKKO existe</p>
-            <blockquote class="thesis-quote">Aprendi cedo o valor de organizações claras, próximas e apoiadas por sistemas. A EKKO existe para construir uma operação com critério, processo e leitura de dados.</blockquote>
+            <blockquote class="thesis-quote">Aprendi cedo o valor de organizações claras, próximas e apoiadas por sistemas. A EKKO existe para colocar a essência em movimento: critério, processo e leitura de dados.</blockquote>
             <p class="thesis-cite">Evelyn · fundadora da EKKO</p>
           </div>
           <div>
             <p class="kicker">Fundadora</p>
-            <p class="lead mt-24">Tecnologia desde os 14 anos, vendas em startups e passagem por agências. Hoje, a EKKO reúne estratégia, operação e agentes em um método que se repete.</p>
-            <p class="thesis-note">Sou Evelyn. Leio o negócio, desenho o caminho e acompanho a operação até o resultado aparecer no caixa.</p>
+            <p class="lead mt-24">Tecnologia desde os 14 anos, vendas em startups, comunidades e agências. Hoje, a EKKO reúne estratégia, operação, canais e agentes em um método que se repete.</p>
+            <p class="thesis-note">Sou Evelyn. Leio o negócio, desenho o caminho e acompanho a operação até o resultado aparecer no caixa. Aprendo com cada operação e com cada comunidade que vejo crescer.</p>
           </div>
         </div>
       </div>
@@ -3474,15 +3830,15 @@
           <span class="sec-no">02</span>
           <span>Diagnóstico</span>
           <span class="sec-line"></span>
-          <span class="sec-meta">A primeira decisão</span>
+          <span class="sec-meta">A primeira leitura</span>
         </div>
 
         <div class="split split--wide">
           <div class="rv">
-            <h2 class="h2">Primeiro o diagnóstico. Depois a <em>estratégia</em>.</h2>
+            <h2 class="h2">Primeiro o diagnóstico. Depois o <em>fluxo</em>.</h2>
           </div>
           <div class="rv" style="--i:1">
-            <p class="lead">Em duas semanas, você entende o que move a receita, onde está o espaço de crescimento e qual rota faz sentido. A metodologia vem depois, como consequência do que os fatos mostram.</p>
+            <p class="lead">Em duas semanas, você entende o que move a receita, onde está o espaço de crescimento e qual rota faz sentido. O método vem depois, como consequência do que os fatos mostram. O caminho nasce da essência e ganha ritmo na operação.</p>
           </div>
         </div>
 
@@ -3491,7 +3847,7 @@
             <div class="step-no">01</div>
             <h3>Diagnóstico</h3>
             <span class="when">2 semanas</span>
-            <p>Imersão na operação, nos canais, nos dados e na voz do cliente. Mapa de oportunidades, ativos e prioridades.</p>
+            <p>Imersão na operação, nos canais, na comunidade, nos dados e na voz do cliente. Mapa de oportunidades, ativos e prioridades.</p>
           </article>
           <article class="step rv" style="--i:1">
             <div class="step-no">02</div>
@@ -3507,14 +3863,120 @@
           </article>
         </div>
 
+        <p class="kicker" style="margin-top: 42px;">O que fica do diagnóstico</p>
+        <div class="moat" style="margin-top: 14px;">
+          <div class="moat-item rv">
+            <span class="m-k">01</span>
+            <h4>Mapa de prioridades</h4>
+            <p>Onde está o espaço, o que sustenta o crescimento e o que vem primeiro.</p>
+          </div>
+          <div class="moat-item rv" style="--i:1">
+            <span class="m-k">02</span>
+            <h4>Rota de 90 dias</h4>
+            <p>A sequência de canais, conversas e entregas do próximo trimestre.</p>
+          </div>
+          <div class="moat-item rv" style="--i:2">
+            <span class="m-k">03</span>
+            <h4>Base de conhecimento</h4>
+            <p>Sua voz, oferta e critérios documentados para o time e os agentes.</p>
+          </div>
+          <div class="moat-item rv" style="--i:3">
+            <span class="m-k">04</span>
+            <h4>Critério de decisão</h4>
+            <p>Indicadores, cadência e regra de revisão para cada ciclo.</p>
+          </div>
+        </div>
+
         <p class="small mt-32">Você aprova a estratégia antes da execução. A EKKO opera o resto.</p>
+      </div>
+    </section>
+
+    <section class="sec band-paper" id="canais" data-nav>
+      <div class="shell">
+        <div class="sec-head">
+          <span class="sec-no">03</span>
+          <span>Canais</span>
+          <span class="sec-line"></span>
+          <span class="sec-meta">Onde a essência encontra gente</span>
+        </div>
+
+        <div class="split split--wide">
+          <div class="rv">
+            <h2 class="h2">A essência circula por <em>quatro canais vivos</em>.</h2>
+          </div>
+          <div class="rv" style="--i:1">
+            <p class="lead">Aquisição é conversa distribuída. Conteúdo, comunidade, parceria e mídia operam juntos, cada um com papel, voz e leitura própria. O cliente chega sabendo quem você é e por que vale a conversa.</p>
+          </div>
+        </div>
+
+        <div class="flow4">
+          <div class="flow4-item rv">
+            <span class="f-no">01 · Conteúdo</span>
+            <h4>Autoridade antes da proposta</h4>
+            <p>Ensaios, vídeos e estudos de caso que explicam o seu critério. A essência em forma de aula.</p>
+            <span class="f-m">Alcance qualificado</span>
+          </div>
+          <div class="flow4-item rv" style="--i:1">
+            <span class="f-no">02 · Comunidade</span>
+            <h4>Pertencimento que vira conversa</h4>
+            <p>Grupos próprios, comunidades de nicho, eventos e rodas de troca. A marca entra com presença e utilidade.</p>
+            <span class="f-m">Membros ativos · conversas</span>
+          </div>
+          <div class="flow4-item rv" style="--i:2">
+            <span class="f-no">03 · Parceria</span>
+            <h4>Confiança emprestada</h4>
+            <p>Criadores, consultores, associações e clientes que apresentam a marca para quem já confia neles.</p>
+            <span class="f-m">Indicações · co-marketing</span>
+          </div>
+          <div class="flow4-item rv" style="--i:3">
+            <span class="f-no">04 · Mídia</span>
+            <h4>Alcance com intenção</h4>
+            <p>Google, Meta, LinkedIn e TikTok com oferta, público e criativo declarados.</p>
+            <span class="f-m">CPL · CAC · reunião</span>
+          </div>
+        </div>
+
+        <p class="small mt-32">Conteúdo abre a porta. Comunidade mantém a conversa. Parceria acelera a confiança. Mídia amplia o alcance. A verba acompanha o retorno de cada frente.</p>
+
+        <div class="comm">
+          <div class="comm-head">
+            <div class="rv">
+              <p class="kicker">Comunidade</p>
+              <h3 class="h3 mt-24">Onde a sua gente já se reúne, a marca entra para <em>contribuir</em>.</h3>
+            </div>
+            <div class="rv" style="--i:1">
+              <p class="lead">Comunidade é o canal mais próximo do cliente. A EKKO mapeia os grupos que já existem, entra com presença e transforma conversa em relação, indicação e receita.</p>
+            </div>
+          </div>
+          <div class="comm-grid">
+            <article class="comm-card rv">
+              <span class="c-k">01</span>
+              <h4>Comunidade própria</h4>
+              <p>Grupo de clientes, lista próxima e encontros da marca. O lugar onde o cliente encontra par e a entrega vira prova.</p>
+              <span class="c-m">Membros ativos · conversas iniciadas</span>
+            </article>
+            <article class="comm-card rv" style="--i:1">
+              <span class="c-k">02</span>
+              <h4>Comunidade de nicho</h4>
+              <p>Fóruns, grupos e associações onde o seu público já troca indicação. A marca participa com utilidade e escuta.</p>
+              <span class="c-m">Presença · menções · convites</span>
+            </article>
+            <article class="comm-card rv" style="--i:2">
+              <span class="c-k">03</span>
+              <h4>Comunidade de clientes</h4>
+              <p>Quem já comprou apresenta quem ainda vai comprar. A EKKO organiza o convite, o conteúdo e o retorno.</p>
+              <span class="c-m">Indicações · recompra · retenção</span>
+            </article>
+          </div>
+          <blockquote class="quote">Comunidade vira canal quando a marca chega com algo a oferecer.</blockquote>
+        </div>
       </div>
     </section>
 
     <section class="sec band-dark" id="operacao" data-nav>
       <div class="shell">
         <div class="sec-head">
-          <span class="sec-no">03</span>
+          <span class="sec-no">04</span>
           <span>Operação</span>
           <span class="sec-line"></span>
           <span class="sec-meta">O sistema em movimento</span>
@@ -3522,7 +3984,7 @@
 
         <div class="split split--wide">
           <div class="rv">
-            <h2 class="h2">A operação roda. A decisão fica <em>com você</em>.</h2>
+            <h2 class="h2">A operação flui. A decisão fica <em>com você</em>.</h2>
           </div>
           <div class="rv" style="--i:1">
             <p class="lead">Um agente atende, qualifica e agenda. O sistema lê eventos, CRM e financeiro e aponta o próximo experimento. A decisão sensível fica com gente.</p>
@@ -3540,8 +4002,8 @@
           <div class="role">
             <span class="role-k">02</span>
             <div>
-              <h4>Executor <span>conversa e operação</span></h4>
-              <p>Atende, qualifica, agenda, acompanha, registra e escala. Cada conversa melhora a próxima.</p>
+              <h4>Executor <span>conversa e comunidade</span></h4>
+              <p>Atende, qualifica, agenda, acompanha e registra. A comunidade recebe conteúdo e resposta com a mesma voz.</p>
             </div>
           </div>
           <div class="role">
@@ -3553,6 +4015,71 @@
           </div>
         </div>
 
+        <div class="human">
+          <div class="human-head">
+            <div class="rv">
+              <p class="kicker">Critério de humanização</p>
+              <h3 class="h3 mt-24">Humano por <em>critério</em>.</h3>
+            </div>
+            <div class="rv" style="--i:1">
+              <p class="lead">A IA conduz o volume e registra cada conversa. A pessoa entra onde a experiência pede presença, com critério escrito e combinado com o seu time.</p>
+            </div>
+          </div>
+          <div class="human-grid">
+            <div class="human-item rv">
+              <span class="x-k">01 · Relação</span>
+              <h4>Decisor e negociação</h4>
+              <p>Primeira reunião, proposta e fechamento. Quem representa a EKKO é gente.</p>
+            </div>
+            <div class="human-item rv" style="--i:1">
+              <span class="x-k">02 · Exceção</span>
+              <h4>Caso fora do padrão</h4>
+              <p>Prazo especial, escopo próprio ou condição comercial. A pessoa avalia e responde.</p>
+            </div>
+            <div class="human-item rv" style="--i:2">
+              <span class="x-k">03 · Marca</span>
+              <h4>Assunto de marca</h4>
+              <p>Tema delicado, posicionamento público e reputação. A palavra final é humana.</p>
+            </div>
+            <div class="human-item rv" style="--i:3">
+              <span class="x-k">04 · Comunidade</span>
+              <h4>Vínculo e presença</h4>
+              <p>Boas-vindas, moderação e encontros. Presença humana para criar relação.</p>
+            </div>
+          </div>
+          <p class="small mt-24">O resto flui com agente, roteiro e registro. O critério fica no log de decisão e vale para cada ciclo.</p>
+        </div>
+
+        <div class="cust">
+          <div class="cust-head">
+            <div class="rv">
+              <p class="kicker">Experiência sob medida</p>
+              <h3 class="h3 mt-24">O método é o mesmo. A experiência é do <em>seu cliente</em>.</h3>
+            </div>
+            <div class="rv" style="--i:1">
+              <p class="lead">Antes de montar qualquer canal, a EKKO lê quem compra de você: o que essa pessoa valoriza, como decide e o que espera depois da entrega. A operação nasce dessa leitura e mantém a experiência íntegra em cada ponto de contato.</p>
+            </div>
+          </div>
+          <div class="cust-grid">
+            <div class="cust-item rv">
+              <span class="x-k">01 · Escuta</span>
+              <h4>Quem compra de você</h4>
+              <p>Entrevistas, vendas e suporte revelam o que o cliente valoriza e como ele decide.</p>
+            </div>
+            <div class="cust-item rv" style="--i:1">
+              <span class="x-k">02 · Desenho</span>
+              <h4>O que ele sente em cada passo</h4>
+              <p>Voz, oferta, canais e comunidade acompanham esse cliente. O método sustenta a consistência.</p>
+            </div>
+            <div class="cust-item rv" style="--i:2">
+              <span class="x-k">03 · Ritual</span>
+              <h4>O que se repete com qualidade</h4>
+              <p>Tempo de resposta, tom, follow-up e pós-venda entram em um padrão próprio da sua operação.</p>
+            </div>
+          </div>
+          <p class="small mt-24">Personalização com método: a essência permanece e a forma acompanha o seu cliente.</p>
+        </div>
+
         <div class="mt-56">
           <div class="split split--wide">
             <div class="rv">
@@ -3560,14 +4087,14 @@
               <h3 class="h3 mt-24">A EKKO entrega o trabalho. A ferramenta fica nos bastidores.</h3>
             </div>
             <div class="rv" style="--i:1">
-              <p class="lead">Campanha no ar, atendimento respondendo, dados reconciliados e relatório na mesa. A IA faz o volume; o time cuida do critério. Você acompanha e aprova cada passo importante.</p>
+              <p class="lead">Campanha no ar, comunidade ativa, atendimento respondendo, dados reconciliados e relatório na mesa. A IA faz o volume; o time cuida do critério. Você acompanha e aprova cada passo importante.</p>
             </div>
           </div>
           <div class="guardrails quad" style="margin-top: 22px;">
             <div class="guard"><span class="g-no">01</span><h4>Trabalho pronto</h4><p>Você recebe a operação rodando, com entregáveis claros e cadência definida.</p></div>
             <div class="guard"><span class="g-no">02</span><h4>Fluxo ponta a ponta</h4><p>Do anúncio à venda e ao pós-venda, o processo roda inteiro, com uma pessoa no que é sensível.</p></div>
             <div class="guard"><span class="g-no">03</span><h4>Preço no resultado</h4><p>O fee acompanha o escopo e o valor entregue. A verba de mídia fica separada.</p></div>
-            <div class="guard"><span class="g-no">04</span><h4>Controle com você</h4><p>Acessos, dados e aprovação ficam na sua mão. A EKKO opera junto e mostra o caminho.</p></div>
+            <div class="guard"><span class="g-no">04</span><h4>Direção com você</h4><p>Acessos, dados e aprovação ficam com você. A EKKO opera junto e mostra o caminho.</p></div>
           </div>
         </div>
       </div>
@@ -3576,7 +4103,7 @@
     <section class="sec" id="mapa" data-nav>
       <div class="shell">
         <div class="sec-head">
-          <span class="sec-no">04</span>
+          <span class="sec-no">05</span>
           <span>Mapa</span>
           <span class="sec-line"></span>
           <span class="sec-meta">A operação inteira</span>
@@ -3655,7 +4182,7 @@
     <section class="sec" id="investimento" data-nav>
       <div class="shell">
         <div class="sec-head">
-          <span class="sec-no">05</span>
+          <span class="sec-no">06</span>
           <span>Investimento</span>
           <span class="sec-line"></span>
           <span class="sec-meta">Escopo à vista</span>
@@ -3666,7 +4193,7 @@
             <h2 class="h2">O valor está à vista. A decisão fica <em>simples</em>.</h2>
           </div>
           <div class="rv" style="--i:1">
-            <p class="lead">Três formas de começar. O diagnóstico vira crédito integral no plano seguinte. O ciclo mínimo de três meses protege a leitura dos fatos.</p>
+            <p class="lead">Três formas de começar. O diagnóstico vira crédito integral no plano seguinte. O ciclo mínimo de três meses protege a leitura dos fatos. Um contrato reúne estratégia, operação, conteúdo, comunidade e dados, com valor mensal previsível. O escopo é desenhado para o seu cliente e para o estágio da sua operação.</p>
           </div>
         </div>
 
@@ -3681,11 +4208,12 @@
             <p class="setup">Pagamento único · 2 semanas · crédito integral</p>
             <ul>
               <li>Imersão com liderança e operação</li>
-              <li>Mapa de prioridades, canais, dados e voz do cliente</li>
+              <li>Mapa de prioridades, canais, comunidade, dados e voz do cliente</li>
               <li>Devolutiva de 90 minutos com rota de 90 dias</li>
               <li>Prioridades, indicadores e critério de revisão</li>
               <li>Crédito integral no plano seguinte</li>
             </ul>
+            <p class="plan-out"><span>No fim do diagnóstico</span>Você tem a rota de 90 dias e o critério para decidir.</p>
             <a class="btn" href="#comece">Começar pelo diagnóstico <span class="ar" aria-hidden="true">→</span></a>
           </article>
 
@@ -3699,11 +4227,12 @@
             <p class="setup">Implantação inclusa · ciclo de 3 meses</p>
             <ul>
               <li>Posicionamento, oferta e voz</li>
-              <li>2 canais de aquisição com leitura semanal</li>
+              <li>3 canais de aquisição, com comunidade e conteúdo</li>
               <li>CRM + atendimento assistido por agente</li>
               <li>Dashboard e relatório mensal</li>
               <li>Ciclo mínimo de 3 meses</li>
             </ul>
+            <p class="plan-out"><span>No fim do ciclo</span>Canais ativos, atendimento assistido e leitura semanal.</p>
             <a class="btn" href="#comece">Estruturar a operação <span class="ar" aria-hidden="true">→</span></a>
           </article>
 
@@ -3718,12 +4247,13 @@
             <p class="setup">Implantação inclusa · ciclo de 3 meses</p>
             <ul>
               <li>Tudo do Estrutura &amp; Operação</li>
-              <li>4 canais + comunidade e conteúdo</li>
+              <li>Todos os canais, com comunidade, conteúdo e parcerias</li>
               <li>Grok + Hermes em operação assistida</li>
               <li>Integrações, automações e dados reconciliados</li>
               <li>Relatório de otimização + log de decisão</li>
               <li>Acompanhamento semanal com decisor</li>
             </ul>
+            <p class="plan-out"><span>No fim do ciclo</span>Marca, canais, comunidade e dados no mesmo fluxo.</p>
             <a class="btn" href="#comece">Conectar o ecossistema <span class="ar" aria-hidden="true">→</span></a>
           </article>
         </div>
@@ -3733,6 +4263,34 @@
           <div class="term"><span class="t-k">Ciclo mínimo</span><p>3 meses para leitura honesta; renovação mensal depois.</p></div>
           <div class="term"><span class="t-k">Itens separados</span><p>Verba de mídia, licenças e produção com preço de mercado.</p></div>
         </div>
+
+        <div class="moat-head">
+          <p class="kicker">Onde o valor aparece</p>
+          <p class="small">Quatro números que a operação move a cada ciclo.</p>
+        </div>
+        <div class="moat" style="margin-top: 14px;">
+          <div class="moat-item rv">
+            <span class="m-k">01 · Receita</span>
+            <h4>Mais contratos</h4>
+            <p>Conversas qualificadas e proposta certa aumentam o fechamento por ciclo.</p>
+          </div>
+          <div class="moat-item rv" style="--i:1">
+            <span class="m-k">02 · Ticket</span>
+            <h4>Preço sustentado</h4>
+            <p>Oferta, prova e entrega consistentes mantêm o valor percebido alto.</p>
+          </div>
+          <div class="moat-item rv" style="--i:2">
+            <span class="m-k">03 · Ciclo</span>
+            <h4>Caminho mais curto</h4>
+            <p>Contexto e acompanhamento encurtam a distância até a decisão de compra.</p>
+          </div>
+          <div class="moat-item rv" style="--i:3">
+            <span class="m-k">04 · Retenção</span>
+            <h4>Base que indica</h4>
+            <p>Entrega e comunidade abrem recompra, indicação e receita recorrente.</p>
+          </div>
+        </div>
+        <p class="small mt-24">Fica com você: acessos, dados, roteiros, dashboard e o método documentado.</p>
 
         <div class="anchor-strip">
           <p><strong>Estrutura</strong> = R$ 150/dia</p>
@@ -3745,7 +4303,7 @@
     <section class="sec band-paper" id="comece">
       <div class="shell">
         <div class="sec-head">
-          <span class="sec-no">06</span>
+          <span class="sec-no">07</span>
           <span>Comece</span>
           <span class="sec-line"></span>
           <span class="sec-meta">O primeiro passo</span>
@@ -3795,6 +4353,22 @@
             <div class="answer">Agentes treinados na sua identidade respondem, qualificam, agendam e registram. O humano decide o sensível. Consentimento, acesso por papel, retenção definida e log fazem parte da arquitetura.</div>
           </details>
           <details>
+            <summary>Onde a pessoa entra na operação?<span class="plus" aria-hidden="true">+</span></summary>
+            <div class="answer">Em relação, exceção, marca e comunidade. O agente atende, qualifica, agenda e registra; a pessoa conduz a negociação, os casos fora do padrão, os assuntos de marca e a vida da comunidade.</div>
+          </details>
+          <details>
+            <summary>A operação é padrão ou sob medida?<span class="plus" aria-hidden="true">+</span></summary>
+            <div class="answer">O método é o mesmo para todos os clientes. A operação é desenhada para o seu: a voz, os canais, a comunidade e os rituais acompanham quem compra de você. A essência permanece e a forma se ajusta ao seu cliente.</div>
+          </details>
+          <details>
+            <summary>Como a comunidade entra na operação?<span class="plus" aria-hidden="true">+</span></summary>
+            <div class="answer">A EKKO mapeia onde a sua gente já se reúne: grupos, fóruns, eventos e a base de clientes. A marca entra com presença, conteúdo e conversa. A comunidade vira canal de aquisição, de prova e de retenção.</div>
+          </details>
+          <details>
+            <summary>Como sei se o investimento se paga?<span class="plus" aria-hidden="true">+</span></summary>
+            <div class="answer">A leitura é feita por canal e por etapa: investimento por lead, investimento por reunião, conversão, ticket e receita. Com esses números, o retorno fica visível e comparável a cada ciclo.</div>
+          </details>
+          <details>
             <summary>O que fica comigo ao final do ciclo?<span class="plus" aria-hidden="true">+</span></summary>
             <div class="answer">Acessos, dados, roteiros, relatórios e o método documentado. A EKKO opera junto; a posse e a decisão continuam com você.</div>
           </details>
@@ -3805,7 +4379,7 @@
     <section class="cta" aria-labelledby="ctaTitle">
       <div class="shell">
         <p class="kicker">O próximo passo</p>
-        <h2 id="ctaTitle">Você define a direção. A gente entrega a <em>operação</em>.</h2>
+        <h2 id="ctaTitle">Você define a direção. A gente põe a essência em <em>movimento</em>.</h2>
         <p>Uma conversa de 30 minutos. Depois, duas semanas de diagnóstico. A partir daí, a EKKO opera, você aprova e o resultado aparece no relatório.</p>
         <div class="cta-actions">
           <a class="btn btn-solid" data-link="whatsapp" href="#comece">Agendar diagnóstico <span class="ar" aria-hidden="true">→</span></a>
@@ -3826,12 +4400,13 @@
       <div class="foot-grid">
         <div class="foot-brand">
           <p class="kicker">EKKO Tech</p>
-          <p>Um ecossistema para negócios de alto ticket: posicionamento definido, canais operando e decisões com fatos.</p>
+          <p>Um ecossistema para negócios de alto ticket: essência definida, canais ativos, comunidade próxima e decisões com fatos.</p>
         </div>
         <div class="foot-col">
           <p class="kicker">Navegar</p>
           <a href="#essencia">Identidade</a>
           <a href="#diagnostico">Diagnóstico</a>
+          <a href="#canais">Canais</a>
           <a href="#operacao">Operação</a>
           <a href="#mapa">Mapa</a>
           <a href="#investimento">Investimento</a>
@@ -3857,10 +4432,11 @@
   <nav class="rail" id="rail" aria-label="Índice da página">
     <a href="#essencia" data-rail="essencia"><span class="lbl">Identidade</span><span>01</span><span class="ln"></span></a>
     <a href="#diagnostico" data-rail="diagnostico"><span class="lbl">Diagnóstico</span><span>02</span><span class="ln"></span></a>
-    <a href="#operacao" data-rail="operacao"><span class="lbl">Operação</span><span>03</span><span class="ln"></span></a>
-    <a href="#mapa" data-rail="mapa"><span class="lbl">Mapa</span><span>04</span><span class="ln"></span></a>
-    <a href="#investimento" data-rail="investimento"><span class="lbl">Investimento</span><span>05</span><span class="ln"></span></a>
-    <a href="#comece" data-rail="comece"><span class="lbl">Comece</span><span>06</span><span class="ln"></span></a>
+    <a href="#canais" data-rail="canais"><span class="lbl">Canais</span><span>03</span><span class="ln"></span></a>
+    <a href="#operacao" data-rail="operacao"><span class="lbl">Operação</span><span>04</span><span class="ln"></span></a>
+    <a href="#mapa" data-rail="mapa"><span class="lbl">Mapa</span><span>05</span><span class="ln"></span></a>
+    <a href="#investimento" data-rail="investimento"><span class="lbl">Investimento</span><span>06</span><span class="ln"></span></a>
+    <a href="#comece" data-rail="comece"><span class="lbl">Comece</span><span>07</span><span class="ln"></span></a>
   </nav>
 
   <script>
@@ -4062,11 +4638,11 @@
         },
         aquisicao: {
           no: "01", tag: "Entrada", title: "Aquisição",
-          desc: "Cada canal com papel, verba e intenção declarada. A demanda chega com origem e contexto.",
+          desc: "Canais e comunidades com papel, verba e intenção declarada. A demanda chega com origem e contexto.",
           entra: "Verba, oferta, público e criativo.",
           sai: "Lead com origem, intenção e consentimento.",
-          mede: "CPL, CAC e custo por reunião.",
-          tools: ["Google", "Meta", "LinkedIn", "TikTok", "SEO"]
+          mede: "CPL, CAC e valor por reunião.",
+          tools: ["Google", "Meta", "LinkedIn", "Comunidade", "SEO"]
         },
         conversa: {
           no: "02", tag: "Relação", title: "Conversa",

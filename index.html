@@ -3242,6 +3242,7 @@
         <a href="#essencia">Identidade</a>
         <a href="#diagnostico">Diagnóstico</a>
         <a href="#operacao">Operação</a>
+        <a href="#mapa">Mapa</a>
         <a href="#investimento">Investimento</a>
         <a href="#comece">Comece</a>
       </nav>
@@ -3260,8 +3261,9 @@
       <a href="#essencia"><span>01</span>Identidade</a>
       <a href="#diagnostico"><span>02</span>Diagnóstico</a>
       <a href="#operacao"><span>03</span>Operação</a>
-      <a href="#investimento"><span>04</span>Investimento</a>
-      <a href="#comece"><span>05</span>Começar</a>
+      <a href="#mapa"><span>04</span>Mapa</a>
+      <a href="#investimento"><span>05</span>Investimento</a>
+      <a href="#comece"><span>06</span>Começar</a>
     </div>
     <div class="menu-foot">
       <span>EKKO Tech · Brasil · 2026</span>
@@ -3571,10 +3573,89 @@
       </div>
     </section>
 
-    <section class="sec" id="investimento" data-nav>
+    <section class="sec" id="mapa" data-nav>
       <div class="shell">
         <div class="sec-head">
           <span class="sec-no">04</span>
+          <span>Mapa</span>
+          <span class="sec-line"></span>
+          <span class="sec-meta">A operação inteira</span>
+        </div>
+
+        <div class="split split--wide">
+          <div class="rv">
+            <h2 class="h2">Sete camadas. Um <em>ciclo</em>.</h2>
+          </div>
+          <div class="rv" style="--i:1">
+            <p class="lead">Abra cada camada para ver o que entra, o que sai e o que é medido. Sete camadas conectadas sustentam a experiência que o seu cliente percebe. O ciclo recomeça com um fato novo.</p>
+          </div>
+        </div>
+
+        <div class="map-grid">
+          <div class="map-stage rv" aria-label="Mapa do ecossistema EKKO">
+            <svg class="map-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+              <circle class="ring" cx="50" cy="50" r="37"/>
+              <line class="spoke" data-key="aquisicao" x1="50" y1="50" x2="50" y2="13"/>
+              <line class="spoke" data-key="conversa" x1="50" y1="50" x2="82" y2="31.5"/>
+              <line class="spoke" data-key="conversao" x1="50" y1="50" x2="82" y2="68.5"/>
+              <line class="spoke" data-key="entrega" x1="50" y1="50" x2="50" y2="87"/>
+              <line class="spoke" data-key="dados" x1="50" y1="50" x2="18" y2="68.5"/>
+              <line class="spoke" data-key="decisao" x1="50" y1="50" x2="18" y2="31.5"/>
+              <circle class="dot" cx="50" cy="13" r=".55"/>
+              <circle class="dot" cx="82" cy="31.5" r=".55"/>
+              <circle class="dot" cx="82" cy="68.5" r=".55"/>
+              <circle class="dot" cx="50" cy="87" r=".55"/>
+              <circle class="dot" cx="18" cy="68.5" r=".55"/>
+              <circle class="dot" cx="18" cy="31.5" r=".55"/>
+            </svg>
+
+            <button class="map-core" type="button" data-key="essencia" style="--x:50%; --y:50%" aria-pressed="true">
+              <span class="c-k">Núcleo</span>
+              <span class="c-n">Identidade</span>
+              <span class="c-s">o que sustenta tudo</span>
+            </button>
+
+            <button class="map-node" type="button" data-key="aquisicao" style="--x:50%; --y:13%" aria-pressed="false">
+              <span class="n-no">01</span><span class="n-name">Aquisição</span>
+            </button>
+            <button class="map-node" type="button" data-key="conversa" style="--x:82%; --y:31.5%" aria-pressed="false">
+              <span class="n-no">02</span><span class="n-name">Conversa</span>
+            </button>
+            <button class="map-node" type="button" data-key="conversao" style="--x:82%; --y:68.5%" aria-pressed="false">
+              <span class="n-no">03</span><span class="n-name">Conversão</span>
+            </button>
+            <button class="map-node" type="button" data-key="entrega" style="--x:50%; --y:87%" aria-pressed="false">
+              <span class="n-no">04</span><span class="n-name">Entrega</span>
+            </button>
+            <button class="map-node" type="button" data-key="dados" style="--x:18%; --y:68.5%" aria-pressed="false">
+              <span class="n-no">05</span><span class="n-name">Dados</span>
+            </button>
+            <button class="map-node" type="button" data-key="decisao" style="--x:18%; --y:31.5%" aria-pressed="false">
+              <span class="n-no">06</span><span class="n-name">Decisão</span>
+            </button>
+          </div>
+
+          <div class="map-detail rv" id="mapDetail" style="--i:1" aria-live="polite">
+            <div class="d-kicker"><span>Camada <b id="mapNo">00</b></span><span id="mapTag">Núcleo</span></div>
+            <h3 id="mapTitle">Identidade</h3>
+            <p class="d-desc" id="mapDesc">O que a empresa é, promete e entrega. A camada que dá sentido a todas as outras.</p>
+            <dl class="d-rows">
+              <div class="d-row"><dt>Entra</dt><dd id="mapEntra">Escuta, entrevistas, vendas, suporte e dados.</dd></div>
+              <div class="d-row"><dt>Sai</dt><dd id="mapSai">Promessa, voz, critérios, limites e rituais.</dd></div>
+              <div class="d-row"><dt>Mede</dt><dd id="mapMede">Aderência entre promessa e entrega.</dd></div>
+            </dl>
+            <div class="chips" id="mapTools"><span>Constituição da marca</span><span>Roteiros</span><span>Base de conhecimento</span></div>
+          </div>
+        </div>
+
+        <p class="ops-note" style="color: var(--faint);">O ciclo recomeça com um fato novo. O sistema aprende a cada volta.</p>
+      </div>
+    </section>
+
+    <section class="sec" id="investimento" data-nav>
+      <div class="shell">
+        <div class="sec-head">
+          <span class="sec-no">05</span>
           <span>Investimento</span>
           <span class="sec-line"></span>
           <span class="sec-meta">Escopo à vista</span>
@@ -3664,7 +3745,7 @@
     <section class="sec band-paper" id="comece">
       <div class="shell">
         <div class="sec-head">
-          <span class="sec-no">05</span>
+          <span class="sec-no">06</span>
           <span>Comece</span>
           <span class="sec-line"></span>
           <span class="sec-meta">O primeiro passo</span>
@@ -3752,6 +3833,7 @@
           <a href="#essencia">Identidade</a>
           <a href="#diagnostico">Diagnóstico</a>
           <a href="#operacao">Operação</a>
+          <a href="#mapa">Mapa</a>
           <a href="#investimento">Investimento</a>
           <a href="#comece">Comece</a>
         </div>
@@ -3776,8 +3858,9 @@
     <a href="#essencia" data-rail="essencia"><span class="lbl">Identidade</span><span>01</span><span class="ln"></span></a>
     <a href="#diagnostico" data-rail="diagnostico"><span class="lbl">Diagnóstico</span><span>02</span><span class="ln"></span></a>
     <a href="#operacao" data-rail="operacao"><span class="lbl">Operação</span><span>03</span><span class="ln"></span></a>
-    <a href="#investimento" data-rail="investimento"><span class="lbl">Investimento</span><span>04</span><span class="ln"></span></a>
-    <a href="#comece" data-rail="comece"><span class="lbl">Comece</span><span>05</span><span class="ln"></span></a>
+    <a href="#mapa" data-rail="mapa"><span class="lbl">Mapa</span><span>04</span><span class="ln"></span></a>
+    <a href="#investimento" data-rail="investimento"><span class="lbl">Investimento</span><span>05</span><span class="ln"></span></a>
+    <a href="#comece" data-rail="comece"><span class="lbl">Comece</span><span>06</span><span class="ln"></span></a>
   </nav>
 
   <script>
@@ -3971,7 +4054,7 @@
       const MAP = {
         essencia: {
           no: "00", tag: "Núcleo", title: "Identidade",
-          desc: "O que a empresa é, promete e recusa. A camada que dá sentido a todas as outras.",
+          desc: "O que a empresa é, promete e entrega. A camada que dá sentido a todas as outras.",
           entra: "Escuta, entrevistas, vendas, suporte e dados.",
           sai: "Promessa, voz, critérios, limites e rituais.",
           mede: "Aderência entre promessa e entrega.",

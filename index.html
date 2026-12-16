@@ -697,6 +697,7 @@
       border-top: 1px solid var(--ink);
       margin-top: clamp(44px, 6vw, 72px);
     }
+    .flow4.flow5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
     .flow4-item {
       position: relative;
       display: flex;
@@ -3328,6 +3329,12 @@
       .j-step:nth-child(2n) { border-right: 0; padding-right: 0; }
       .j-step:last-child { border-bottom: 0; }
       .j-step:last-child:nth-child(odd) { grid-column: span 2; border-right: 0; padding-right: 0; }
+      .flow4.flow5 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .flow4.flow5 .flow4-item { border-bottom: 1px solid var(--line); padding-bottom: 18px; }
+      .flow4.flow5 .flow4-item:nth-child(3) { border-right: 0; padding-right: 0; }
+      .flow4.flow5 .flow4-item:nth-child(4),
+      .flow4.flow5 .flow4-item:nth-child(5) { border-bottom: 0; padding-bottom: 0; padding-top: 18px; }
+      .flow4.flow5 .flow4-item:nth-child(5) { border-right: 0; padding-right: 0; }
       .comm-head { grid-template-columns: minmax(0, 1fr); }
       .human-head { grid-template-columns: minmax(0, 1fr); }
       .human-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -3409,7 +3416,7 @@
       .ask-grid { grid-template-columns: minmax(0, 1fr); }
       .ask { border-right: 0; padding: 14px 0; border-bottom: 1px solid var(--line); }
       .ask:last-child { border-bottom: 0; }
-      .flow4 { grid-template-columns: minmax(0, 1fr); }
+      .flow4, .flow4.flow5 { grid-template-columns: minmax(0, 1fr); }
       .comm-grid { grid-template-columns: minmax(0, 1fr); }
       .human-grid { grid-template-columns: minmax(0, 1fr); }
       .human-item { border-right: 0; padding-right: 0; }
@@ -3916,14 +3923,14 @@
 
         <div class="split split--wide">
           <div class="rv">
-            <h2 class="h2">A essência circula por <em>quatro canais vivos</em>.</h2>
+            <h2 class="h2">A essência circula por <em>cinco canais vivos</em>.</h2>
           </div>
           <div class="rv" style="--i:1">
-            <p class="lead">Aquisição é conversa distribuída. Conteúdo, comunidade, parceria e mídia operam juntos, cada um com papel, voz e leitura própria. O cliente chega sabendo quem você é e por que vale a conversa.</p>
+            <p class="lead">Aquisição é conversa distribuída. Conteúdo, comunidade, prospecção, parceria e mídia operam juntos, cada um com papel, voz e leitura própria. O cliente chega sabendo quem você é e por que vale a conversa.</p>
           </div>
         </div>
 
-        <div class="flow4">
+        <div class="flow4 flow5">
           <div class="flow4-item rv">
             <span class="f-no">01 · Conteúdo</span>
             <h4>Autoridade antes da proposta</h4>
@@ -3937,20 +3944,26 @@
             <span class="f-m">Membros ativos · conversas</span>
           </div>
           <div class="flow4-item rv" style="--i:2">
-            <span class="f-no">03 · Parceria</span>
+            <span class="f-no">03 · Prospecção</span>
+            <h4>Oportunidade com precisão</h4>
+            <p>Contas escolhidas por perfil e momento, com abordagem pessoal e cadência assistida por agente.</p>
+            <span class="f-m">Contas · conversas · reuniões</span>
+          </div>
+          <div class="flow4-item rv" style="--i:3">
+            <span class="f-no">04 · Parceria</span>
             <h4>Confiança emprestada</h4>
             <p>Criadores, consultores, associações e clientes que apresentam a marca para quem já confia neles.</p>
             <span class="f-m">Indicações · co-marketing</span>
           </div>
-          <div class="flow4-item rv" style="--i:3">
-            <span class="f-no">04 · Mídia</span>
+          <div class="flow4-item rv" style="--i:4">
+            <span class="f-no">05 · Mídia</span>
             <h4>Alcance com intenção</h4>
             <p>Google, Meta, LinkedIn e TikTok com oferta, público e criativo declarados.</p>
             <span class="f-m">CPL · CAC · reunião</span>
           </div>
         </div>
 
-        <p class="small mt-32">Conteúdo abre a porta. Comunidade mantém a conversa. Parceria acelera a confiança. Mídia amplia o alcance. A verba acompanha o retorno de cada frente.</p>
+        <p class="small mt-32">Conteúdo abre a porta. Comunidade mantém a conversa. Prospecção busca a conta certa. Parceria acelera a confiança. Mídia amplia o alcance. A verba acompanha o retorno de cada frente.</p>
 
         <div class="comm">
           <div class="comm-head">
@@ -4266,6 +4279,7 @@
               <li>Tudo do Estrutura &amp; Operação</li>
               <li>Todos os canais, com comunidade, conteúdo e parcerias</li>
               <li>Grok + Hermes em operação assistida</li>
+              <li>Prospecção ativa assistida por agente</li>
               <li>Integrações, automações e dados reconciliados</li>
               <li>Relatório de otimização + log de decisão</li>
               <li>Acompanhamento semanal com decisor</li>
@@ -4279,6 +4293,31 @@
           <div class="term"><span class="t-k">Crédito do diagnóstico</span><p>R$ 3.500 abatidos no primeiro mês do plano.</p></div>
           <div class="term"><span class="t-k">Ciclo mínimo</span><p>3 meses para leitura honesta; renovação mensal depois.</p></div>
           <div class="term"><span class="t-k">Itens separados</span><p>Verba de mídia, licenças e produção com preço de mercado.</p></div>
+        </div>
+
+        <div class="moat-head">
+          <p class="kicker">Esteira de entrada</p>
+          <p class="small">Cada etapa prepara a próxima. Você entra pelo ponto certo.</p>
+        </div>
+        <div class="steps" style="margin-top: 18px;">
+          <article class="step rv">
+            <div class="step-no">01</div>
+            <h3>Diagnóstico</h3>
+            <span class="when">entrada</span>
+            <p>Leitura da operação, rota de 90 dias e decisão com contexto. O crédito segue para o plano.</p>
+          </article>
+          <article class="step rv" style="--i:1">
+            <div class="step-no">02</div>
+            <h3>Operação</h3>
+            <span class="when">base</span>
+            <p>Canais, atendimento, CRM e relatório no ar. A operação ganha ritmo e leitura semanal.</p>
+          </article>
+          <article class="step rv" style="--i:2">
+            <div class="step-no">03</div>
+            <h3>Ecossistema</h3>
+            <span class="when">escala</span>
+            <p>Comunidade, prospecção ativa, agentes e dados no mesmo fluxo. O investimento segue o retorno.</p>
+          </article>
         </div>
 
         <div class="moat-head">
@@ -4655,11 +4694,11 @@
         },
         aquisicao: {
           no: "01", tag: "Entrada", title: "Aquisição",
-          desc: "Canais e comunidades com papel, verba e intenção declarada. A demanda chega com origem e contexto.",
-          entra: "Verba, oferta, público e criativo.",
+          desc: "Canais, comunidade e prospecção com papel, verba e intenção declarada. A demanda chega com origem e contexto.",
+          entra: "Verba, oferta, público, lista e criativo.",
           sai: "Lead com origem, intenção e consentimento.",
           mede: "CPL, CAC e valor por reunião.",
-          tools: ["Google", "Meta", "LinkedIn", "Comunidade", "SEO"]
+          tools: ["Google", "Meta", "LinkedIn", "Comunidade", "Prospecção"]
         },
         conversa: {
           no: "02", tag: "Relação", title: "Conversa",
